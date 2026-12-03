@@ -522,6 +522,13 @@ button, input, select, textarea {
 }
 
 /* Upcoming Events Cards */
+.event-card:only-child {
+  grid-column: 1 / -1;
+  max-width: 680px;
+  width: 100%;
+  margin: 0 auto;
+}
+
 .event-card {
   border-top: 3px solid var(--navy);
 }

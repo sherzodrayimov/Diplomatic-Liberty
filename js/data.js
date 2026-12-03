@@ -42,7 +42,7 @@ window.DL_DATA = {
       minDesc: "Har bir vazirlik o'z yo'nalishi bo'yicha yillik reja tuzadi, loyihalarni muvofiqlashtiradi va Kengash oldida hisobdor bo'ladi.",
       eventsEyebrow: "Upcoming Events",
       eventsTitle: "Yaqinlashib Kelayotgan Tadbirlar",
-      eventsDesc: "Klubimiz tomonidan tashkil etilayotgan ochiq forumlar, debatlar va intellektual uchrashuvlarda ishtirok eting.",
+      eventsDesc: "Klubimiz tomonidan tashkil etilayotgan eng yaqin tadbir bilan tanishing va ishtirokchi sifatida ro'yxatdan o'ting.",
       eventParticipateBtn: "Ishtirok etish →",
       teamEyebrow: "Boshqaruv va Jamoa",
       teamTitle: "Jamoamiz",
@@ -52,7 +52,7 @@ window.DL_DATA = {
       partDesc: "Hamkorlik tenglik, o'zaro hurmat va manfaat asosida quriladi; Klub hamkor tashkilotlar mustaqilligini hurmat qiladi.",
       regEyebrow: "Onlayn Ro'yxatdan O'tish",
       regTitle: "Tadbirga Ishtirokchi Sifatida Yozilish",
-      regDesc: "O'zingiz qiziqqan tadbirni tanlang va ishtirokchi sifatida ro'yxatdan o'ting.",
+      regDesc: "Tadbirni tanlang va ishtirokchi sifatida ro'yxatdan o'ting.",
       lblEventSelect: "Qaysi tadbirda ishtirok etmoqchisiz? *",
       lblName: "To'liq ism-familiyangiz (F.I.Sh.) *",
       lblFaculty: "Fakultet / OTM *",
@@ -102,7 +102,7 @@ window.DL_DATA = {
       minDesc: "Each ministry develops an annual action plan, coordinates projects, and reports transparently to the Council.",
       eventsEyebrow: "Upcoming Events",
       eventsTitle: "Upcoming Club Events",
-      eventsDesc: "Join open forums, diplomatic debates, and intellectual evenings organized by our Club.",
+      eventsDesc: "Discover our upcoming flagship event and register to participate.",
       eventParticipateBtn: "Participate →",
       teamEyebrow: "Governance & Team",
       teamTitle: "Our Team",
@@ -112,7 +112,7 @@ window.DL_DATA = {
       partDesc: "Partnerships are built on equality, mutual respect, and shared benefit while respecting each organization's autonomy.",
       regEyebrow: "Online Registration",
       regTitle: "Register as an Event Participant",
-      regDesc: "Select an upcoming event and submit your details to reserve your seat.",
+      regDesc: "Select the event and submit your details to reserve your spot.",
       lblEventSelect: "Which event would you like to attend? *",
       lblName: "Full Name *",
       lblFaculty: "Faculty / University *",
@@ -325,48 +325,18 @@ window.DL_DATA = {
   ],
   events: [
     {
-      id: "Diplomatic Liberty: Ochilish Marosimi va Taqdimot",
-      date: { uz: "Tez kunda · Dekabr", en: "Coming Soon · December" },
+      id: "Talant Show",
+      date: { uz: "Tez kunda", en: "Coming Soon" },
       category: { uz: "Asosiy Tadbir", en: "Flagship Event" },
       title: {
-        uz: "«Diplomatic Liberty» Rasmiy Ochilish Marosimi",
-        en: "«Diplomatic Liberty» Official Opening Ceremony"
+        uz: "Talant Show",
+        en: "Talant Show"
       },
       description: {
-        uz: "Klubning maqsadlari, 5 ta vazirlik taqdimoti, yillik loyihalar rejasi hamda talabalar bilan ochiq muloqot uchrashuvi.",
-        en: "Presentation of the Club's vision, the 5 ministries, annual roadmap, and open networking session with students."
+        uz: "Talabalarning ijodiy qobiliyatlari, sahna mahorati va noyob iste'dodlarini namoyish etuvchi katta shou-kecha. Ishtirokchi yoki tomoshabin sifatida ro'yxatdan o'ting!",
+        en: "A grand showcase celebrating students' creative talents, stage performance, and unique skills. Register now to participate!"
       },
-      location: { uz: "JIDU Asosiy Majlislar Zali", en: "UWED Main Conference Hall" },
-      organizer: { uz: "Vazirlar Kengashi", en: "Council of Ministers" }
-    },
-    {
-      id: "Diplomatik Muzokaralar va Debat Forumi",
-      date: { uz: "Dekabr · 2-hafta", en: "December · Week 2" },
-      category: { uz: "Diplomatiya", en: "Diplomacy" },
-      title: {
-        uz: "Diplomatik Muzokaralar va Debat Forumi",
-        en: "Diplomatic Negotiation & Debate Forum"
-      },
-      description: {
-        uz: "Xalqaro munosabatlar va zamonaviy diplomatiya mavzularida jamoaviy debatlar hamda muzokara simulyatsiyasi.",
-        en: "Team debates and negotiation simulations on contemporary international relations and diplomacy."
-      },
-      location: { uz: "JIDU B-bino, Konferensiya xonasi", en: "UWED Building B, Conference Room" },
-      organizer: { uz: "Tashqi ishlar vazirligi", en: "Ministry of Foreign Affairs" }
-    },
-    {
-      id: "Kitobxonlik va Intellektual Kechasi",
-      date: { uz: "Dekabr · 3-hafta", en: "December · Week 3" },
-      category: { uz: "Madaniyat", en: "Culture" },
-      title: {
-        uz: "Kitobxonlik va Intellektual Munozara Kechasi",
-        en: "Book Club & Intellectual Discussion Evening"
-      },
-      description: {
-        uz: "Siyosiy-iqtisodiy va jahon adabiyoti durdonalari tahlili, erkin fikr almashinuvi va intellektual viktorina.",
-        en: "Analysis of political-economic and world literature classics, open discussion, and intellectual quiz."
-      },
-      location: { uz: "JIDU Axborot-resurs markazi", en: "UWED Information Resource Center" },
+      location: { uz: "JIDU, A-faollar zali", en: "UWED, Assembly Hall A" },
       organizer: { uz: "Madaniyat va yoshlar ishlari vazirligi", en: "Ministry of Culture & Youth Affairs" }
     }
   ],
@@ -375,7 +345,7 @@ window.DL_DATA = {
       lead: true,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Klub Prezidenti", en: "Club President" },
-      name: { uz: "Ism Familiya", en: "Full Name" },
+      name: { uz: "Tursunov Salohiddin", en: "Salohiddin Tursunov" },
       bio: {
         uz: "Vazirlar Kengashi raisi, umumiy strategiya va Universitet ma'muriyati bilan hamkorlik.",
         en: "Chair of the Council of Ministers, overall strategy and university liaison."
@@ -385,7 +355,7 @@ window.DL_DATA = {
       lead: false,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Sport va tadbirlar vaziri", en: "Minister of Sports & Events" },
-      name: { uz: "Ism Familiya", en: "Full Name" },
+      name: { uz: "Kattaqulov Jamsher", en: "Jamsher Kattaqulov" },
       bio: {
         uz: "Turnirlar, madaniy-sport tadbirlari va tadbirlar xavfsizligi mas'uli.",
         en: "Leads sports tournaments, major club events, and venue coordination."
@@ -395,7 +365,7 @@ window.DL_DATA = {
       lead: false,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Madaniyat va yoshlar ishlari vaziri", en: "Minister of Culture & Youth Affairs" },
-      name: { uz: "Ism Familiya", en: "Full Name" },
+      name: { uz: "Samira Gaziyeva", en: "Samira Gaziyeva" },
       bio: {
         uz: "Kitobxonlik, intellektual loyihalar va talabalar tashabbuslari reestri mas'uli.",
         en: "Leads reading clubs, intellectual evenings, and the campus proposals registry."
@@ -405,7 +375,7 @@ window.DL_DATA = {
       lead: false,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Media va raqamli ishlar vaziri", en: "Minister of Media & Digital Affairs" },
-      name: { uz: "Ism Familiya", en: "Full Name" },
+      name: { uz: "Ismoilov Isroil", en: "Isroil Ismoilov" },
       bio: {
         uz: "Rasmiy media kanallar, brending, veb-sayt va raqamli arxiv mas'uli.",
         en: "Leads official media channels, branding, website, and digital archives."
@@ -415,7 +385,7 @@ window.DL_DATA = {
       lead: false,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Tashqi ishlar vaziri", en: "Minister of Foreign Affairs" },
-      name: { uz: "Ism Familiya", en: "Full Name" },
+      name: { uz: "Rayimov Sherzod", en: "Sherzod Rayimov" },
       bio: {
         uz: "Universitetlararo aloqalar, memorandumlar va delegatsiyalar protokoli mas'uli.",
         en: "Leads inter-university partnerships, memoranda, and delegation protocol."
@@ -425,7 +395,7 @@ window.DL_DATA = {
       lead: false,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Moliya va rivojlanish vaziri", en: "Minister of Finance & Development" },
-      name: { uz: "Ism Familiya", en: "Full Name" },
+      name: { uz: "Baxodirov Abdurashid", en: "Abdurashid Baxodirov" },
       bio: {
         uz: "Ochiq kirim-chiqim reestri, grantlar va rivojlanish rejasi mas'uli.",
         en: "Leads transparent financial reporting, grants, and long-term growth."
