@@ -7,9 +7,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css?v=6">
-  <link rel="stylesheet" href="css/style.css?v=6">
-  <link rel="stylesheet" href="css/animations.css?v=6">
+  <link rel="stylesheet" href="css/variables.css?v=7">
+  <link rel="stylesheet" href="css/style.css?v=7">
+  <link rel="stylesheet" href="css/animations.css?v=7">
 </head>
 <body>
   <div class="top-bar">
@@ -36,9 +36,9 @@
         <a href="#about" class="nav__link" data-i18n="navAbout">Missiya</a>
         <a href="#programs" class="nav__link" data-i18n="navPrograms">Yo'nalishlar</a>
         <a href="#ministries" class="nav__link" data-i18n="navMinistries">5 Vazirlik</a>
+        <a href="#events" class="nav__link" data-i18n="navEvents">Tadbirlar</a>
         <a href="#team" class="nav__link" data-i18n="navTeam">Jamoamiz</a>
         <a href="#partners" class="nav__link" data-i18n="navPartners">Hamkorlar</a>
-        <a href="#volunteer" class="nav__link" data-i18n="navVolunteer">Volontyorlik</a>
       </nav>
 
       <div class="header__actions">
@@ -59,7 +59,7 @@
           <h1 class="hero__title" data-i18n="heroTitle">Diplomatiya, <span>Bir Oila</span> va Talabalar Tashabbusi</h1>
           <p class="hero__subtitle" data-i18n="heroSubtitle">Talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan hamkorlik tarmog'ini yaratish platformasi.</p>
           <div class="hero__actions">
-            <a href="#volunteer" class="btn btn--primary" data-i18n="heroBtnJoin">Volontyor bo'lish</a>
+            <a href="#events" class="btn btn--primary" data-i18n="heroBtnEvents">Tadbirlarda ishtirok etish</a>
             <a href="#ministries" class="btn btn--outline" data-i18n="heroBtnExplore">Vazirliklar bilan tanishish</a>
           </div>
           <div class="hero__stats">
@@ -113,7 +113,7 @@
           <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">Barchasi</button>
           <button type="button" class="filter-btn" data-filter="diplomacy" data-i18n="filterDiplomacy">Diplomatiya va Protokol</button>
           <button type="button" class="filter-btn" data-filter="skills" data-i18n="filterSkills">Tillar va IT</button>
-          <button type="button" class="filter-btn" data-filter="campus" data-i18n="filterCampus">Kampus va Volontyorlik</button>
+          <button type="button" class="filter-btn" data-filter="campus" data-i18n="filterCampus">Kampus Tashabbuslari</button>
           <button type="button" class="filter-btn" data-filter="culture" data-i18n="filterCulture">Kitobxonlik va Sport</button>
         </div>
         <div class="grid-3" id="programsGrid"></div>
@@ -125,13 +125,24 @@
         <div class="section-header">
           <span class="section-eyebrow" data-i18n="minEyebrow">Ijroiya Tuzilma · 5 Vazirlik</span>
           <h2 class="section-title" data-i18n="minTitle">Vazirlar Kengashi va 5 Asosiy Vazirlik</h2>
-          <p class="section-desc" data-i18n="minDesc">Har bir vazirlik o'z yo'nalishi bo'yicha yillik reja tuzadi, ko'ngillilar jamoasini shakllantiradi va Kengash oldida hisobdor bo'ladi.</p>
+          <p class="section-desc" data-i18n="minDesc">Har bir vazirlik o'z yo'nalishi bo'yicha yillik reja tuzadi, loyihalarni muvofiqlashtiradi va Kengash oldida hisobdor bo'ladi.</p>
         </div>
         <div class="grid-3" id="ministriesGrid"></div>
       </div>
     </section>
 
-    <section id="team" class="section section--alt">
+    <section id="events" class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="eventsEyebrow">Upcoming Events</span>
+          <h2 class="section-title" data-i18n="eventsTitle">Yaqinlashib Kelayotgan Tadbirlar</h2>
+          <p class="section-desc" data-i18n="eventsDesc">Klubimiz tomonidan tashkil etilayotgan ochiq forumlar, debatlar va intellektual uchrashuvlarda ishtirok eting.</p>
+        </div>
+        <div class="grid-3" id="eventsGrid"></div>
+      </div>
+    </section>
+
+    <section id="team" class="section">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow" data-i18n="teamEyebrow">Boshqaruv va Jamoa</span>
@@ -142,7 +153,7 @@
       </div>
     </section>
 
-    <section id="partners" class="section">
+    <section id="partners" class="section section--alt">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow" data-i18n="partEyebrow">Hamkorlarimiz</span>
@@ -153,36 +164,41 @@
       </div>
     </section>
 
-    <section id="volunteer" class="section section--alt">
+    <section id="register" class="section">
       <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow" data-i18n="volEyebrow">Onlayn Ro'yxatdan O'tish</span>
-          <h2 class="section-title" data-i18n="volTitle">Elektron Volontyorlik Anketasi</h2>
-          <p class="section-desc" data-i18n="volDesc">Klub vazirliklarida ko'ngilli sifatida ishtirok etish uchun quyidagi anketani to'ldiring.</p>
-        </div>
+        <div class="register-wrap">
+          <div class="section-header">
+            <span class="section-eyebrow" data-i18n="regEyebrow">Onlayn Ro'yxatdan O'tish</span>
+            <h2 class="section-title" data-i18n="regTitle">Tadbirga Ishtirokchi Sifatida Yozilish</h2>
+            <p class="section-desc" data-i18n="regDesc">O'zingiz qiziqqan tadbirni tanlang va ishtirokchi sifatida ro'yxatdan o'ting.</p>
+          </div>
 
-        <div class="volunteer-grid">
-          <form class="form-card" id="volunteerForm">
+          <form class="form-card" id="eventRegForm">
+            <div class="form-group">
+              <label class="form-label" for="regEventSelect" data-i18n="lblEventSelect">Qaysi tadbirda ishtirok etmoqchisiz? *</label>
+              <select class="form-control" id="regEventSelect" required></select>
+            </div>
+
             <div class="form-row">
               <div class="form-group">
-                <label class="form-label" for="volName" data-i18n="lblName">To'liq ism-familiyangiz (F.I.Sh.) *</label>
-                <input class="form-control" id="volName" type="text" required placeholder="Masalan: Karimov Sardor">
+                <label class="form-label" for="regName" data-i18n="lblName">To'liq ism-familiyangiz (F.I.Sh.) *</label>
+                <input class="form-control" id="regName" type="text" required placeholder="Masalan: Karimov Sardor">
               </div>
               <div class="form-group">
-                <label class="form-label" for="volFaculty" data-i18n="lblFaculty">Fakultet / OTM *</label>
-                <select class="form-control" id="volFaculty" required>
+                <label class="form-label" for="regFaculty" data-i18n="lblFaculty">Fakultet / OTM *</label>
+                <select class="form-control" id="regFaculty" required>
                   <option value="Xalqaro iqtisodiyot va menejment (JIDU)">Xalqaro iqtisodiyot va menejment (JIDU)</option>
                   <option value="Xalqaro munosabatlar (JIDU)">Xalqaro munosabatlar (JIDU)</option>
                   <option value="Xalqaro huquq (JIDU)">Xalqaro huquq (JIDU)</option>
-                  <option value="Boshqa OTM (Hamkor volontyor)">Boshqa OTM (Hamkor volontyor)</option>
+                  <option value="Boshqa OTM talabasi">Boshqa OTM talabasi</option>
                 </select>
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-group">
-                <label class="form-label" for="volCourse" data-i18n="lblCourse">Bosqich (Kurs) *</label>
-                <select class="form-control" id="volCourse" required>
+                <label class="form-label" for="regCourse" data-i18n="lblCourse">Bosqich (Kurs) *</label>
+                <select class="form-control" id="regCourse" required>
                   <option value="1-kurs">1-kurs</option>
                   <option value="2-kurs">2-kurs</option>
                   <option value="3-kurs">3-kurs</option>
@@ -191,47 +207,19 @@
                 </select>
               </div>
               <div class="form-group">
-                <label class="form-label" for="volContact" data-i18n="lblContact">Telefon yoki Telegram (@username) *</label>
-                <input class="form-control" id="volContact" type="text" required placeholder="+998 90 123 45 67 / @username">
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label class="form-label" for="volMinistry" data-i18n="lblMinistry">Qaysi vazirlikka qo'shilmoqchisiz? *</label>
-                <select class="form-control" id="volMinistry" required>
-                  <option value="Sport va tadbirlar vazirligi">Sport va tadbirlar vazirligi</option>
-                  <option value="Madaniyat va yoshlar ishlari vazirligi">Madaniyat va yoshlar ishlari vazirligi</option>
-                  <option value="Media va raqamli ishlar vazirligi">Media va raqamli ishlar vazirligi</option>
-                  <option value="Tashqi ishlar vazirligi">Tashqi ishlar vazirligi</option>
-                  <option value="Moliya va rivojlanish vazirligi">Moliya va rivojlanish vazirligi</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="volSkills" data-i18n="lblSkills">Chet tillari va ko'nikmalaringiz</label>
-                <input class="form-control" id="volSkills" type="text" placeholder="Masalan: Ingliz tili (B2/C1), SMM, Dizayn">
+                <label class="form-label" for="regContact" data-i18n="lblContact">Telefon yoki Telegram (@username) *</label>
+                <input class="form-control" id="regContact" type="text" required placeholder="+998 90 123 45 67 / @username">
               </div>
             </div>
 
             <div class="form-group">
-              <label class="form-label" for="volMotivation" data-i18n="lblMotivation">Nima uchun volontyor bo'lishni xohlaysiz? *</label>
-              <textarea class="form-control" id="volMotivation" rows="3" required placeholder="Qisqacha maqsad va tashabbuslaringizni yozing..."></textarea>
+              <label class="form-label" for="regNote" data-i18n="lblNote">Qo'shimcha savol yoki taklifingiz (ixtiyoriy)</label>
+              <textarea class="form-control" id="regNote" rows="2" placeholder="Savol yoki takliflaringiz bo'lsa yozib qoldiring..."></textarea>
             </div>
 
-            <button type="submit" class="btn btn--primary" data-i18n="btnSubmit">Volontyorlik arizasini yuborish</button>
-            <div class="alert-success" id="volunteerSuccess" data-i18n="successMsg">✓ Arizangiz muvaffaqiyatli qabul qilindi! Tez orada mas'ul vazirlik siz bilan bog'lanadi.</div>
+            <button type="submit" class="btn btn--primary" data-i18n="btnSubmit">Ishtirok etish uchun ro'yxatdan o'tish</button>
+            <div class="alert-success" id="eventRegSuccess" data-i18n="successMsg">✓ Ro'yxatdan o'tishingiz muvaffaqiyatli qabul qilindi! Tadbir tafsilotlari tez orada sizga yuboriladi.</div>
           </form>
-
-          <aside class="side-panel">
-            <span class="badge-tag">Google Forms Sync</span>
-            <h3 class="card-title">Google Formani Saytga Ulash</h3>
-            <p class="card-text" style="margin-bottom:14px;">Arizalar to'g'ridan-to'g'ri Google Formangizga ochilishi uchun formaning <strong>viewform</strong> havolasini kiriting:</p>
-            <div class="form-group">
-              <input class="form-control" id="googleFormUrlInput" type="url" placeholder="https://docs.google.com/forms/d/e/.../viewform">
-            </div>
-            <button type="button" class="btn btn--outline btn--sm" id="saveGoogleFormBtn">Havolani saqlash</button>
-            <p id="googleFormStatus" style="margin-top:10px; font-size:0.84rem; color:#065F46;"></p>
-          </aside>
         </div>
       </div>
     </section>
@@ -247,14 +235,14 @@
             <span class="brand__sub" style="color:#C5A059;">Jahon iqtisodiyoti va diplomatiya universiteti</span>
           </span>
         </div>
-        <a href="#volunteer" class="btn btn--primary btn--sm">Volontyor bo'lish</a>
+        <a href="#events" class="btn btn--primary btn--sm" data-i18n="footerBtnEvents">Tadbirlar</a>
       </div>
       <p class="footer__copy">© «Diplomatic Liberty» talabalar klubi. Barcha huquqlar himoyalangan.</p>
     </div>
   </footer>
 
-  <script src="js/data.js?v=6"></script>
-  <script src="js/main.js?v=6"></script>
-  <script src="js/animations.js?v=6"></script>
+  <script src="js/data.js?v=7"></script>
+  <script src="js/main.js?v=7"></script>
+  <script src="js/animations.js?v=7"></script>
 </body>
 </html>

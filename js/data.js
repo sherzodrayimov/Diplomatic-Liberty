@@ -8,13 +8,13 @@ window.DL_DATA = {
       navAbout: "Missiya",
       navPrograms: "Yo'nalishlar",
       navMinistries: "5 Vazirlik",
+      navEvents: "Tadbirlar",
       navTeam: "Jamoamiz",
       navPartners: "Hamkorlar",
-      navVolunteer: "Volontyorlik",
       heroPill: "Rasmiy Talabalar Klubi",
       heroTitle: "Diplomatiya, <span>Bir Oila</span> va Talabalar Tashabbusi",
       heroSubtitle: "Talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan hamkorlik tarmog'ini yaratish platformasi.",
-      heroBtnJoin: "Volontyor bo'lish",
+      heroBtnEvents: "Tadbirlarda ishtirok etish",
       heroBtnExplore: "Vazirliklar bilan tanishish",
       stat1Num: "5",
       stat1Label: "Asosiy Vazirlik",
@@ -34,30 +34,33 @@ window.DL_DATA = {
       filterAll: "Barchasi",
       filterDiplomacy: "Diplomatiya va Protokol",
       filterSkills: "Tillar va IT",
-      filterCampus: "Kampus va Volontyorlik",
+      filterCampus: "Kampus Tashabbuslari",
       filterCulture: "Kitobxonlik va Sport",
       minEyebrow: "Ijroiya Tuzilma · 5 Vazirlik",
       minTitle: "Vazirlar Kengashi va 5 Asosiy Vazirlik",
-      minDesc: "Har bir vazirlik o'z yo'nalishi bo'yicha yillik reja tuzadi, ko'ngillilar jamoasini shakllantiradi va Kengash oldida hisobdor bo'ladi.",
-      minJoinBtn: "Ushbu vazirlikka volontyor bo'lish →",
+      minDesc: "Har bir vazirlik o'z yo'nalishi bo'yicha yillik reja tuzadi, loyihalarni muvofiqlashtiradi va Kengash oldida hisobdor bo'ladi.",
+      eventsEyebrow: "Upcoming Events",
+      eventsTitle: "Yaqinlashib Kelayotgan Tadbirlar",
+      eventsDesc: "Klubimiz tomonidan tashkil etilayotgan ochiq forumlar, debatlar va intellektual uchrashuvlarda ishtirok eting.",
+      eventParticipateBtn: "Ishtirok etish →",
       teamEyebrow: "Boshqaruv va Jamoa",
       teamTitle: "Jamoamiz",
       teamDesc: "Klub faoliyatini Prezident va beshta yo'nalish bo'yicha mas'ul vazirlar jamoasi boshqaradi.",
       partEyebrow: "Hamkorlarimiz",
       partTitle: "Talabalar Tashkilotlari bilan Hamkorlik",
       partDesc: "Hamkorlik tenglik, o'zaro hurmat va manfaat asosida quriladi; Klub hamkor tashkilotlar mustaqilligini hurmat qiladi.",
-      volEyebrow: "Onlayn Ro'yxatdan O'tish",
-      volTitle: "Elektron Volontyorlik Anketasi",
-      volDesc: "Klub vazirliklarida ko'ngilli sifatida ishtirok etish uchun quyidagi anketani to'ldiring.",
+      regEyebrow: "Onlayn Ro'yxatdan O'tish",
+      regTitle: "Tadbirga Ishtirokchi Sifatida Yozilish",
+      regDesc: "O'zingiz qiziqqan tadbirni tanlang va ishtirokchi sifatida ro'yxatdan o'ting.",
+      lblEventSelect: "Qaysi tadbirda ishtirok etmoqchisiz? *",
       lblName: "To'liq ism-familiyangiz (F.I.Sh.) *",
       lblFaculty: "Fakultet / OTM *",
       lblCourse: "Bosqich (Kurs) *",
       lblContact: "Telefon yoki Telegram (@username) *",
-      lblMinistry: "Qaysi vazirlikka qo'shilmoqchisiz? *",
-      lblSkills: "Chet tillari va ko'nikmalaringiz",
-      lblMotivation: "Nima uchun volontyor bo'lishni xohlaysiz? *",
-      btnSubmit: "Volontyorlik arizasini yuborish",
-      successMsg: "✓ Arizangiz muvaffaqiyatli qabul qilindi! Tez orada mas'ul vazirlik siz bilan bog'lanadi."
+      lblNote: "Qo'shimcha savol yoki taklifingiz (ixtiyoriy)",
+      btnSubmit: "Ishtirok etish uchun ro'yxatdan o'tish",
+      successMsg: "✓ Ro'yxatdan o'tishingiz muvaffaqiyatli qabul qilindi! Tadbir tafsilotlari tez orada sizga yuboriladi.",
+      footerBtnEvents: "Tadbirlar"
     },
     en: {
       univRibbon: "Student Club under the University of World Economy and Diplomacy (UWED)",
@@ -65,13 +68,13 @@ window.DL_DATA = {
       navAbout: "Mission",
       navPrograms: "Programs",
       navMinistries: "5 Ministries",
+      navEvents: "Upcoming Events",
       navTeam: "Our Team",
       navPartners: "Partners",
-      navVolunteer: "Volunteering",
       heroPill: "Official Student Club",
       heroTitle: "Diplomacy, <span>One Family</span> & Student Initiative",
       heroSubtitle: "A self-governing student platform dedicated to meaningful extracurricular life, unlocking university opportunities, and building respectful inter-university cooperation.",
-      heroBtnJoin: "Become a Volunteer",
+      heroBtnEvents: "Participate in Events",
       heroBtnExplore: "Explore 5 Ministries",
       stat1Num: "5",
       stat1Label: "Core Ministries",
@@ -91,30 +94,33 @@ window.DL_DATA = {
       filterAll: "All",
       filterDiplomacy: "Diplomacy & Protocol",
       filterSkills: "Languages & IT",
-      filterCampus: "Campus & Volunteering",
+      filterCampus: "Campus Initiatives",
       filterCulture: "Reading & Sports",
       minEyebrow: "Executive Structure · 5 Ministries",
       minTitle: "Council of Ministers & 5 Core Ministries",
-      minDesc: "Each ministry develops an annual action plan, forms a volunteer team, and reports transparently to the Council.",
-      minJoinBtn: "Volunteer for this ministry →",
+      minDesc: "Each ministry develops an annual action plan, coordinates projects, and reports transparently to the Council.",
+      eventsEyebrow: "Upcoming Events",
+      eventsTitle: "Upcoming Club Events",
+      eventsDesc: "Join open forums, diplomatic debates, and intellectual evenings organized by our Club.",
+      eventParticipateBtn: "Participate →",
       teamEyebrow: "Governance & Team",
       teamTitle: "Our Team",
       teamDesc: "The Club is led by the President and a dedicated team of five ministers overseeing core directions.",
       partEyebrow: "Our Partners",
       partTitle: "Cooperation with Student Organizations",
       partDesc: "Partnerships are built on equality, mutual respect, and shared benefit while respecting each organization's autonomy.",
-      volEyebrow: "Online Registration",
-      volTitle: "Electronic Volunteering Application",
-      volDesc: "Complete the form below to join one of the Club's ministries as a volunteer.",
+      regEyebrow: "Online Registration",
+      regTitle: "Register as an Event Participant",
+      regDesc: "Select an upcoming event and submit your details to reserve your seat.",
+      lblEventSelect: "Which event would you like to attend? *",
       lblName: "Full Name *",
       lblFaculty: "Faculty / University *",
       lblCourse: "Year of Study *",
       lblContact: "Phone or Telegram (@username) *",
-      lblMinistry: "Which ministry would you like to join? *",
-      lblSkills: "Foreign Languages & Skills",
-      lblMotivation: "Why do you want to become a volunteer? *",
-      btnSubmit: "Submit Volunteer Application",
-      successMsg: "✓ Your application has been received! The relevant ministry will contact you shortly."
+      lblNote: "Questions or comments (optional)",
+      btnSubmit: "Register to Participate",
+      successMsg: "✓ Your registration has been received! Event details will be sent to you shortly.",
+      footerBtnEvents: "Upcoming Events"
     }
   },
   principles: [
@@ -208,11 +214,11 @@ window.DL_DATA = {
     },
     {
       cat: "campus",
-      tag: { uz: "Volontyorlik", en: "Volunteering" },
-      title: { uz: "Talabalar Ovozi va Ko'ngillilik", en: "Student Voice & Volunteering" },
+      tag: { uz: "Tashabbus", en: "Initiative" },
+      title: { uz: "Talabalar Ovozi va Tashabbuslar", en: "Student Voice & Initiatives" },
       text: {
-        uz: "Talabalar murojaatlarini tizimli yig'ish hamda yirik tadbirlarda ko'ngillilar jamoasini muvofiqlashtirish.",
-        en: "Collecting student initiatives and coordinating volunteer teams at major university events."
+        uz: "Talabalar murojaatlarini tizimli yig'ish hamda universitet hayotini boyituvchi loyihalarni qo'llab-quvvatlash.",
+        en: "Collecting student ideas systematically and supporting projects that enrich campus life."
       }
     },
     {
@@ -236,7 +242,6 @@ window.DL_DATA = {
   ],
   ministries: [
     {
-      id: "Sport va tadbirlar vazirligi",
       tag: { uz: "01 · Vazirlik", en: "01 · Ministry" },
       title: { uz: "Sport va tadbirlar vazirligi", en: "Ministry of Sports & Events" },
       tasks: {
@@ -253,24 +258,22 @@ window.DL_DATA = {
       }
     },
     {
-      id: "Madaniyat va yoshlar ishlari vazirligi",
       tag: { uz: "02 · Vazirlik", en: "02 · Ministry" },
       title: { uz: "Madaniyat va yoshlar ishlari vazirligi", en: "Ministry of Culture & Youth Affairs" },
       tasks: {
         uz: [
           "Madaniy, intellektual va kitobxonlik tadbirlarini o'tkazish",
           "Talabalar murojaat va kampus takliflari reestrini yuritish",
-          "Ko'ngillilik tashabbuslari va iqtidorli talabalarni qo'llab-quvvatlash"
+          "Yoshlar tashabbuslari va iqtidorli talabalarni qo'llab-quvvatlash"
         ],
         en: [
           "Hosting cultural, intellectual, and book club events",
           "Maintaining the registry of student proposals and campus ideas",
-          "Supporting volunteer initiatives and talented students"
+          "Supporting youth initiatives and talented students"
         ]
       }
     },
     {
-      id: "Media va raqamli ishlar vazirligi",
       tag: { uz: "03 · Vazirlik", en: "03 · Ministry" },
       title: { uz: "Media va raqamli ishlar vazirligi", en: "Ministry of Media & Digital Affairs" },
       tasks: {
@@ -287,24 +290,22 @@ window.DL_DATA = {
       }
     },
     {
-      id: "Tashqi ishlar vazirligi",
       tag: { uz: "04 · Vazirlik", en: "04 · Ministry" },
       title: { uz: "Tashqi ishlar vazirligi", en: "Ministry of Foreign Affairs" },
       tasks: {
         uz: [
           "Universitetlararo aloqalar va hamkorlik memorandumlari loyihalari",
           "Rasmiy delegatsiyalarni kutib olish va diplomatik protokol",
-          "Boshqa OTMlardagi hamkor a'zolar bilan qo'shma loyihalar"
+          "Boshqa OTMlardagi hamkor tashkilotlar bilan qo'shma loyihalar"
         ],
         en: [
           "Inter-university relations and cooperation memoranda",
           "Hosting delegations and managing diplomatic protocol",
-          "Joint projects with partner members from other universities"
+          "Joint projects with partner student organizations"
         ]
       }
     },
     {
-      id: "Moliya va rivojlanish vazirligi",
       tag: { uz: "05 · Vazirlik", en: "05 · Ministry" },
       title: { uz: "Moliya va rivojlanish vazirligi", en: "Ministry of Finance & Development" },
       tasks: {
@@ -319,6 +320,53 @@ window.DL_DATA = {
           "Developing the Club's long-term growth strategy"
         ]
       }
+    }
+  ],
+  events: [
+    {
+      id: "Diplomatic Liberty: Ochilish Marosimi va Taqdimot",
+      date: { uz: "Tez kunda · Dekabr", en: "Coming Soon · December" },
+      category: { uz: "Asosiy Tadbir", en: "Flagship Event" },
+      title: {
+        uz: "«Diplomatic Liberty» Rasmiy Ochilish Marosimi",
+        en: "«Diplomatic Liberty» Official Opening Ceremony"
+      },
+      description: {
+        uz: "Klubning maqsadlari, 5 ta vazirlik taqdimoti, yillik loyihalar rejasi hamda talabalar bilan ochiq muloqot uchrashuvi.",
+        en: "Presentation of the Club's vision, the 5 ministries, annual roadmap, and open networking session with students."
+      },
+      location: { uz: "JIDU Asosiy Majlislar Zali", en: "UWED Main Conference Hall" },
+      organizer: { uz: "Vazirlar Kengashi", en: "Council of Ministers" }
+    },
+    {
+      id: "Diplomatik Muzokaralar va Debat Forumi",
+      date: { uz: "Dekabr · 2-hafta", en: "December · Week 2" },
+      category: { uz: "Diplomatiya", en: "Diplomacy" },
+      title: {
+        uz: "Diplomatik Muzokaralar va Debat Forumi",
+        en: "Diplomatic Negotiation & Debate Forum"
+      },
+      description: {
+        uz: "Xalqaro munosabatlar va zamonaviy diplomatiya mavzularida jamoaviy debatlar hamda muzokara simulyatsiyasi.",
+        en: "Team debates and negotiation simulations on contemporary international relations and diplomacy."
+      },
+      location: { uz: "JIDU B-bino, Konferensiya xonasi", en: "UWED Building B, Conference Room" },
+      organizer: { uz: "Tashqi ishlar vazirligi", en: "Ministry of Foreign Affairs" }
+    },
+    {
+      id: "Kitobxonlik va Intellektual Kechasi",
+      date: { uz: "Dekabr · 3-hafta", en: "December · Week 3" },
+      category: { uz: "Madaniyat", en: "Culture" },
+      title: {
+        uz: "Kitobxonlik va Intellektual Munozara Kechasi",
+        en: "Book Club & Intellectual Discussion Evening"
+      },
+      description: {
+        uz: "Siyosiy-iqtisodiy va jahon adabiyoti durdonalari tahlili, erkin fikr almashinuvi va intellektual viktorina.",
+        en: "Analysis of political-economic and world literature classics, open discussion, and intellectual quiz."
+      },
+      location: { uz: "JIDU Axborot-resurs markazi", en: "UWED Information Resource Center" },
+      organizer: { uz: "Madaniyat va yoshlar ishlari vazirligi", en: "Ministry of Culture & Youth Affairs" }
     }
   ],
   team: [

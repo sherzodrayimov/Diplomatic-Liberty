@@ -39,7 +39,7 @@
         });
       }, { threshold: 0.05 });
 
-      const revealSelector = ".section-header, .principle-card, .program-card, .ministry-card, .team-card, .partner-card, .form-card, .side-panel";
+      const revealSelector = ".section-header, .principle-card, .program-card, .ministry-card, .event-card, .team-card, .partner-card, .form-card";
       const hasFinePointer = window.matchMedia("(pointer: fine)").matches;
 
       const bindCards = () => {
@@ -54,7 +54,7 @@
           }
         });
 
-        document.querySelectorAll(".principle-card, .program-card, .ministry-card, .team-card, .partner-card, .emblem-card").forEach((card) => {
+        document.querySelectorAll(".principle-card, .program-card, .ministry-card, .event-card, .team-card, .partner-card, .emblem-card").forEach((card) => {
           if (card.dataset.dlTilt) return;
           card.dataset.dlTilt = "1";
           card.classList.add("dl-card-fx");

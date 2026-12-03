@@ -79,7 +79,6 @@
   function renderMinistries() {
     const wrap = document.getElementById("ministriesGrid");
     if (!wrap) return;
-    const joinText = window.DL_DATA.i18n[currentLang].minJoinBtn;
     wrap.innerHTML = window.DL_DATA.ministries.map((m) => `
       <article class="ministry-card">
         <div>
@@ -89,18 +88,51 @@
             ${m.tasks[currentLang].map((t) => `<li>${t}</li>`).join("")}
           </ul>
         </div>
-        <button type="button" class="btn btn--outline btn--sm js-select-ministry" data-ministry="${m.id}">
-          ${joinText}
+      </article>
+    `).join("");
+  }
+
+  function renderEvents() {
+    const wrap = document.getElementById("eventsGrid");
+    const select = document.getElementById("regEventSelect");
+    const btnText = window.DL_DATA.i18n[currentLang].eventParticipateBtn;
+    const locLabel = currentLang === "uz" ? "Manzil:" : "Location:";
+    const orgLabel = currentLang === "uz" ? "Mas'ul:" : "Organizer:";
+
+    if (select) {
+      const prevVal = select.value;
+      select.innerHTML = window.DL_DATA.events.map((ev) => `
+        <option value="${ev.id}">${ev.title[currentLang]}</option>
+      `).join("");
+      if (prevVal) select.value = prevVal;
+    }
+
+    if (!wrap) return;
+    wrap.innerHTML = window.DL_DATA.events.map((ev) => `
+      <article class="event-card">
+        <div>
+          <div class="event-card__top">
+            <span class="event-card__date">${ev.date[currentLang]}</span>
+            <span class="badge-tag" style="margin-bottom:0;">${ev.category[currentLang]}</span>
+          </div>
+          <h3 class="card-title">${ev.title[currentLang]}</h3>
+          <p class="card-text">${ev.description[currentLang]}</p>
+          <div class="event-card__meta">
+            <span><strong>${locLabel}</strong> ${ev.location[currentLang]}</span>
+            <span><strong>${orgLabel}</strong> ${ev.organizer[currentLang]}</span>
+          </div>
+        </div>
+        <button type="button" class="btn btn--primary btn--sm js-participate-event" data-event="${ev.id}">
+          ${btnText}
         </button>
       </article>
     `).join("");
 
-    wrap.querySelectorAll(".js-select-ministry").forEach((btn) => {
+    wrap.querySelectorAll(".js-participate-event").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const select = document.getElementById("volMinistry");
-        if (select) select.value = btn.dataset.ministry;
-        const volSection = document.getElementById("volunteer");
-        if (volSection) volSection.scrollIntoView({ behavior: "smooth" });
+        if (select) select.value = btn.dataset.event;
+        const regSection = document.getElementById("register");
+        if (regSection) regSection.scrollIntoView({ behavior: "smooth" });
       });
     });
   }
@@ -144,6 +176,7 @@
     renderPrinciples();
     renderPrograms();
     renderMinistries();
+    renderEvents();
     renderTeam();
     renderPartners();
   }
@@ -178,32 +211,13 @@
       });
     });
 
-    const volForm = document.getElementById("volunteerForm");
-    const volSuccess = document.getElementById("volunteerSuccess");
-    if (volForm && volSuccess) {
-      volForm.addEventListener("submit", (e) => {
+    const regForm = document.getElementById("eventRegForm");
+    const regSuccess = document.getElementById("eventRegSuccess");
+    if (regForm && regSuccess) {
+      regForm.addEventListener("submit", (e) => {
         e.preventDefault();
-        const gfUrl = localStorage.getItem("dl_google_form_url");
-        if (gfUrl && gfUrl.startsWith("https://docs.google.com/forms")) {
-          window.open(gfUrl, "_blank", "noopener");
-        }
-        volSuccess.classList.add("show");
-        volForm.reset();
-      });
-    }
-
-    const gfInput = document.getElementById("googleFormUrlInput");
-    const gfBtn = document.getElementById("saveGoogleFormBtn");
-    const gfStatus = document.getElementById("googleFormStatus");
-    if (gfInput && gfBtn) {
-      const saved = localStorage.getItem("dl_google_form_url");
-      if (saved) gfInput.value = saved;
-      gfBtn.addEventListener("click", () => {
-        const val = gfInput.value.trim();
-        localStorage.setItem("dl_google_form_url", val);
-        if (gfStatus) {
-          gfStatus.textContent = val ? "✓ Havola saqlandi." : "Havola tozalandi.";
-        }
+        regSuccess.classList.add("show");
+        regForm.reset();
       });
     }
   });
