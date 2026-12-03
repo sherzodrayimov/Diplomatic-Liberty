@@ -214,10 +214,44 @@
     const regForm = document.getElementById("eventRegForm");
     const regSuccess = document.getElementById("eventRegSuccess");
     if (regForm && regSuccess) {
-      regForm.addEventListener("submit", (e) => {
+      regForm.addEventListener("submit", async (e) => {
         e.preventDefault();
-        regSuccess.classList.add("show");
-        regForm.reset();
+        const submitBtn = regForm.querySelector('button[type="submit"]');
+        const origText = submitBtn ? submitBtn.textContent : "";
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = currentLang === "uz" ? "Yuborilmoqda..." : "Submitting...";
+        }
+
+        const payload = {
+          event: document.getElementById("regEventSelect").value,
+          name: document.getElementById("regName").value.trim(),
+          faculty: document.getElementById("regFaculty").value,
+          course: document.getElementById("regCourse").value,
+          contact: document.getElementById("regContact").value.trim(),
+          note: document.getElementById("regNote").value.trim()
+        };
+
+        try {
+          const webhook = window.DL_DATA && window.DL_DATA.webhookUrl;
+          if (webhook) {
+            await fetch(webhook, {
+              method: "POST",
+              mode: "no-cors",
+              headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: JSON.stringify(payload)
+            });
+          }
+          regSuccess.classList.add("show");
+          regForm.reset();
+        } catch (err) {
+          alert(currentLang === "uz" ? "Xatolik yuz berdi. Qayta urinib ko'ring." : "An error occurred. Please try again.");
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = origText;
+          }
+        }
       });
     }
   });

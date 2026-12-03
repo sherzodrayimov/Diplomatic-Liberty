@@ -1,6 +1,7 @@
 /* === DIPLOMATIC LIBERTY — MA'LUMOTLAR VA TARJIMALAR BAZASI === */
 window.DL_DATA = {
   lang: "uz",
+  webhookUrl: "https://script.google.com/macros/s/AKfycbx1baYTdZaiZ9R38UFh5SlIjQbpOga3_lJffplbYu6HAqfkO2qa3g8-XPQVKP4SDPRI/exec",
   i18n: {
     uz: {
       univRibbon: "Jahon iqtisodiyoti va diplomatiya universiteti (JIDU / UWED) qoshidagi talabalar klubi",
