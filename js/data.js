@@ -8,10 +8,10 @@ window.DL_DATA = {
       navAbout: "Missiya",
       navPrograms: "Yo'nalishlar",
       navMinistries: "5 Vazirlik",
-      navTeam: "Jamoa",
+      navTeam: "Jamoamiz",
       navPartners: "Hamkorlar",
       navVolunteer: "Volontyorlik",
-      heroPill: "Rasmiy Talabalar Klubi · Toshkent, 2026",
+      heroPill: "Rasmiy Talabalar Klubi",
       heroTitle: "Diplomatiya, <span>Bir Oila</span> va Talabalar Tashabbusi",
       heroSubtitle: "Talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan hamkorlik tarmog'ini yaratish platformasi.",
       heroBtnJoin: "Volontyor bo'lish",
@@ -25,7 +25,6 @@ window.DL_DATA = {
       stat4Num: "100%",
       stat4Label: "Ochiq Boshqaruv",
       emblemTitle: "«Diplomatic Liberty»",
-      emblemMeta: "Globus · Lavr novdalari · Ochiq kitob",
       aboutEyebrow: "Missiya va Qadriyatlar",
       aboutTitle: "Klubning Missiyasi va 4 Asosiy Tamoyili",
       aboutDesc: "Biz talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan keng hamkorlik tarmog'ini yaratish uchun birlashganmiz.",
@@ -42,12 +41,11 @@ window.DL_DATA = {
       minDesc: "Har bir vazirlik o'z yo'nalishi bo'yicha yillik reja tuzadi, ko'ngillilar jamoasini shakllantiradi va Kengash oldida hisobdor bo'ladi.",
       minJoinBtn: "Ushbu vazirlikka volontyor bo'lish →",
       teamEyebrow: "Boshqaruv va Jamoa",
-      teamTitle: "Tashkiliy Tuzilma va Jamoa",
-      teamDesc: "Nizom ilovasiga muvofiq Klubni Prezident va beshta vazirdan iborat Vazirlar Kengashi boshqaradi.",
+      teamTitle: "Jamoamiz",
+      teamDesc: "Klub faoliyatini Prezident va beshta yo'nalish bo'yicha mas'ul vazirlar jamoasi boshqaradi.",
       partEyebrow: "Hamkorlarimiz",
       partTitle: "Talabalar Tashkilotlari bilan Hamkorlik",
       partDesc: "Hamkorlik tenglik, o'zaro hurmat va manfaat asosida quriladi; Klub hamkor tashkilotlar mustaqilligini hurmat qiladi.",
-      partAddBtn: "+ Yangi hamkor yoki klub logosini qo'shish",
       volEyebrow: "Onlayn Ro'yxatdan O'tish",
       volTitle: "Elektron Volontyorlik Anketasi",
       volDesc: "Klub vazirliklarida ko'ngilli sifatida ishtirok etish uchun quyidagi anketani to'ldiring.",
@@ -67,10 +65,10 @@ window.DL_DATA = {
       navAbout: "Mission",
       navPrograms: "Programs",
       navMinistries: "5 Ministries",
-      navTeam: "Team",
+      navTeam: "Our Team",
       navPartners: "Partners",
       navVolunteer: "Volunteering",
-      heroPill: "Official Student Club · Tashkent, 2026",
+      heroPill: "Official Student Club",
       heroTitle: "Diplomacy, <span>One Family</span> & Student Initiative",
       heroSubtitle: "A self-governing student platform dedicated to meaningful extracurricular life, unlocking university opportunities, and building respectful inter-university cooperation.",
       heroBtnJoin: "Become a Volunteer",
@@ -84,7 +82,6 @@ window.DL_DATA = {
       stat4Num: "100%",
       stat4Label: "Open Governance",
       emblemTitle: "«Diplomatic Liberty»",
-      emblemMeta: "Globe · Laurel Wreath · Open Book",
       aboutEyebrow: "Mission & Values",
       aboutTitle: "Club Mission & 4 Core Principles",
       aboutDesc: "We unite to organize meaningful student life, activate underutilized university opportunities, and build a cooperative network grounded in mutual respect.",
@@ -101,12 +98,11 @@ window.DL_DATA = {
       minDesc: "Each ministry develops an annual action plan, forms a volunteer team, and reports transparently to the Council.",
       minJoinBtn: "Volunteer for this ministry →",
       teamEyebrow: "Governance & Team",
-      teamTitle: "Organizational Structure & Team",
-      teamDesc: "In accordance with the Charter Appendix, the Club is governed by the President and the Council of Five Ministers.",
+      teamTitle: "Our Team",
+      teamDesc: "The Club is led by the President and a dedicated team of five ministers overseeing core directions.",
       partEyebrow: "Our Partners",
       partTitle: "Cooperation with Student Organizations",
       partDesc: "Partnerships are built on equality, mutual respect, and shared benefit while respecting each organization's autonomy.",
-      partAddBtn: "+ Add New Partner or Club Logo",
       volEyebrow: "Online Registration",
       volTitle: "Electronic Volunteering Application",
       volDesc: "Complete the form below to join one of the Club's ministries as a volunteer.",
@@ -281,12 +277,12 @@ window.DL_DATA = {
         uz: [
           "Rasmiy kanallar (veb-sayt, Telegram, ijtimoiy tarmoqlar) boshqaruvi",
           "Brend, logotipdan to'g'ri foydalanish va foto/video yoritish",
-          "A'zolar ro'yxati va 5 yillik raqamli arxiv xavfsizligi"
+          "A'zolar ro'yxati va raqamli arxiv xavfsizligi"
         ],
         en: [
           "Managing official channels (website, Telegram, social media)",
           "Brand and logo stewardship plus photo/video coverage",
-          "Maintaining member registry and 5-year digital archive"
+          "Maintaining member registry and digital archive security"
         ]
       }
     },
@@ -325,82 +321,62 @@ window.DL_DATA = {
       }
     }
   ],
-  hierarchy: [
-    {
-      step: { uz: "1-bosqich · Rahbariyat", en: "Level 1 · Leadership" },
-      name: { uz: "Klub Prezidenti", en: "Club President" },
-      detail: {
-        uz: "Prezident — Klub rahbari va Vazirlar Kengashi raisi (Nizom 21–24-bandlar). Universitet ma'muriyati, boshqa OTMlar va tashkilotlar bilan Klub nomidan muloqot qiladi, vazirlarni tayinlaydi va yillik hisobot beradi.",
-        en: "The President leads the Club and chairs the Council of Ministers (Charter Art. 21–24), representing the Club before university administration and external partners."
-      }
-    },
-    {
-      step: { uz: "2-bosqich · Kollegial Organ", en: "Level 2 · Executive Body" },
-      name: { uz: "Vazirlar Kengashi (5 Vazir)", en: "Council of Ministers (5 Ministers)" },
-      detail: {
-        uz: "Vazirlar Kengashi Prezident va 5 ta vazirdan iborat (Nizom 25–27-bandlar). Muhim qarorlar Kengashda jamoa bo'lib qabul qilinadi, bayonnoma 3 kun ichida tuziladi va a'zolarga ochiq e'lon qilinadi.",
-        en: "Composed of the President and 5 Ministers (Charter Art. 25–27). Decisions are made collectively with minutes published openly within 3 days."
-      }
-    },
-    {
-      step: { uz: "3-bosqich · Ijro va Volontyorlar", en: "Level 3 · Operations" },
-      name: { uz: "Ishchi Guruhlar va Ko'ngillilar", en: "Working Groups & Volunteers" },
-      detail: {
-        uz: "Har bir vazirlik huzurida loyihaviy ishchi guruhlar va ko'ngilli talabalar jamoalari faoliyat yuritadi (Nizom 32-band). Har bir talaba o'z qiziqishiga mos vazirlikda tajriba orttirishi mumkin.",
-        en: "Project working groups and student volunteer teams operate under each ministry (Charter Art. 32), giving every student hands-on leadership experience."
-      }
-    }
-  ],
   team: [
     {
-      initials: "DL",
+      lead: true,
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Klub Prezidenti", en: "Club President" },
-      name: { uz: "Prezident (Ta'sischi)", en: "President (Founder)" },
+      name: { uz: "Ism Familiya", en: "Full Name" },
       bio: {
         uz: "Vazirlar Kengashi raisi, umumiy strategiya va Universitet ma'muriyati bilan hamkorlik.",
         en: "Chair of the Council of Ministers, overall strategy and university liaison."
       }
     },
     {
-      initials: "ST",
+      lead: false,
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Sport va tadbirlar vaziri", en: "Minister of Sports & Events" },
-      name: { uz: "Vazirlik Rahbari", en: "Ministry Lead" },
+      name: { uz: "Ism Familiya", en: "Full Name" },
       bio: {
         uz: "Turnirlar, madaniy-sport tadbirlari va tadbirlar xavfsizligi mas'uli.",
         en: "Leads sports tournaments, major club events, and venue coordination."
       }
     },
     {
-      initials: "MY",
+      lead: false,
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Madaniyat va yoshlar ishlari vaziri", en: "Minister of Culture & Youth Affairs" },
-      name: { uz: "Vazirlik Rahbari", en: "Ministry Lead" },
+      name: { uz: "Ism Familiya", en: "Full Name" },
       bio: {
         uz: "Kitobxonlik, intellektual loyihalar va talabalar tashabbuslari reestri mas'uli.",
         en: "Leads reading clubs, intellectual evenings, and the campus proposals registry."
       }
     },
     {
-      initials: "MR",
+      lead: false,
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Media va raqamli ishlar vaziri", en: "Minister of Media & Digital Affairs" },
-      name: { uz: "Vazirlik Rahbari", en: "Ministry Lead" },
+      name: { uz: "Ism Familiya", en: "Full Name" },
       bio: {
         uz: "Rasmiy media kanallar, brending, veb-sayt va raqamli arxiv mas'uli.",
         en: "Leads official media channels, branding, website, and digital archives."
       }
     },
     {
-      initials: "TI",
+      lead: false,
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Tashqi ishlar vaziri", en: "Minister of Foreign Affairs" },
-      name: { uz: "Vazirlik Rahbari", en: "Ministry Lead" },
+      name: { uz: "Ism Familiya", en: "Full Name" },
       bio: {
         uz: "Universitetlararo aloqalar, memorandumlar va delegatsiyalar protokoli mas'uli.",
         en: "Leads inter-university partnerships, memoranda, and delegation protocol."
       }
     },
     {
-      initials: "MR",
+      lead: false,
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Moliya va rivojlanish vaziri", en: "Minister of Finance & Development" },
-      name: { uz: "Vazirlik Rahbari", en: "Ministry Lead" },
+      name: { uz: "Ism Familiya", en: "Full Name" },
       bio: {
         uz: "Ochiq kirim-chiqim reestri, grantlar va rivojlanish rejasi mas'uli.",
         en: "Leads transparent financial reporting, grants, and long-term growth."

@@ -39,7 +39,7 @@
         });
       }, { threshold: 0.05 });
 
-      const revealSelector = ".section-header, .principle-card, .program-card, .ministry-card, .team-card, .partner-card, .hierarchy-box, .form-card, .side-panel";
+      const revealSelector = ".section-header, .principle-card, .program-card, .ministry-card, .team-card, .partner-card, .form-card, .side-panel";
       const hasFinePointer = window.matchMedia("(pointer: fine)").matches;
 
       const bindCards = () => {

@@ -44,7 +44,7 @@ button, input, select, textarea {
 /* Top University Ribbon */
 .top-bar {
   background: var(--navy);
-  color: rgba(255, 255, 255, 0.9);
+  color: rgba(255, 255, 255, 0.92);
   font-size: 0.8125rem;
   padding: 8px 0;
   border-bottom: 1px solid rgba(197, 160, 89, 0.25);
@@ -365,16 +365,16 @@ button, input, select, textarea {
   background: #FFFFFF;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 32px;
+  padding: 34px;
   text-align: center;
   box-shadow: var(--shadow-lg);
   position: relative;
 }
 
 .emblem-card__ring {
-  width: 220px;
-  height: 220px;
-  margin: 0 auto 20px;
+  width: 224px;
+  height: 224px;
+  margin: 0 auto 18px;
   border-radius: 50%;
   padding: 10px;
   border: 2px solid var(--gold);
@@ -396,12 +396,6 @@ button, input, select, textarea {
   font-family: var(--font-serif);
   font-size: 1.25rem;
   color: var(--navy);
-  margin-bottom: 6px;
-}
-
-.emblem-card__meta {
-  font-size: 0.85rem;
-  color: var(--text-muted);
 }
 
 /* Grids & Cards */
@@ -423,7 +417,7 @@ button, input, select, textarea {
   gap: 24px;
 }
 
-.principle-card, .program-card, .ministry-card, .team-card, .partner-card {
+.principle-card, .program-card, .ministry-card, .partner-card {
   background: #FFFFFF;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -527,100 +521,72 @@ button, input, select, textarea {
   font-weight: 700;
 }
 
-/* Governance / Team Hierarchy */
-.hierarchy-box {
+/* Team Section — Executive Portrait Cards */
+.team-card {
   background: #FFFFFF;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 28px;
-  margin-bottom: 36px;
+  overflow: hidden;
   box-shadow: var(--shadow-sm);
-}
-
-.hierarchy-tabs {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  margin-bottom: 20px;
-}
-
-.hierarchy-tab {
-  text-align: left;
-  padding: 16px 18px;
-  border-radius: var(--radius-md);
-  border: 1.5px solid var(--border);
-  background: var(--bg-alt);
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.hierarchy-tab.active {
-  background: #FFFFFF;
-  border-color: var(--burgundy);
-  box-shadow: var(--shadow-sm);
-}
-
-.hierarchy-tab__step {
-  font-size: 0.74rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var(--burgundy);
-  display: block;
-  margin-bottom: 4px;
-}
-
-.hierarchy-tab__name {
-  font-family: var(--font-serif);
-  font-weight: 700;
-  color: var(--navy);
-  font-size: 1rem;
-}
-
-.hierarchy-detail {
-  padding: 18px 20px;
-  background: var(--bg-alt);
-  border-left: 4px solid var(--burgundy);
-  border-radius: var(--radius-sm);
-  font-size: 0.95rem;
-  color: var(--text-body);
-}
-
-.team-card__avatar {
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--navy), var(--navy-light));
-  color: #FFFFFF;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-serif);
-  font-weight: 700;
-  font-size: 1.2rem;
-  margin-bottom: 14px;
-  border: 2px solid var(--gold);
+  flex-direction: column;
+}
+
+.team-card--lead {
+  border-top: 3px solid var(--gold);
+}
+
+.team-card__photo-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #E9EEF5;
+  border-bottom: 1px solid var(--border);
   overflow: hidden;
 }
 
+.team-card__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s var(--ease);
+}
+
+.team-card:hover .team-card__photo {
+  transform: scale(1.03);
+}
+
+.team-card__body {
+  padding: 22px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
 .team-card__role {
-  font-size: 0.82rem;
-  font-weight: 600;
+  display: inline-block;
+  width: fit-content;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
   color: var(--burgundy);
-  margin-bottom: 6px;
+  background: rgba(110, 29, 47, 0.08);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.team-card__name {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  color: var(--navy);
+  margin-bottom: 8px;
 }
 
 /* Partners */
-.partners-top {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
-  margin-bottom: 36px;
-}
-
 .partner-card__logo-wrap {
-  height: 110px;
+  height: 116px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -632,8 +598,8 @@ button, input, select, textarea {
 }
 
 .partner-card__logo {
-  max-height: 78px;
-  max-width: 210px;
+  max-height: 82px;
+  max-width: 220px;
   object-fit: contain;
 }
 
@@ -711,65 +677,6 @@ button, input, select, textarea {
   box-shadow: var(--shadow-sm);
 }
 
-/* Modal */
-.modal {
-  position: fixed;
-  inset: 0;
-  z-index: 2000;
-  background: rgba(11, 31, 58, 0.55);
-  backdrop-filter: blur(4px);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-
-.modal.open {
-  display: flex;
-}
-
-.modal__dialog {
-  background: #FFFFFF;
-  border-radius: var(--radius-lg);
-  max-width: 540px;
-  width: 100%;
-  padding: 28px;
-  box-shadow: var(--shadow-lg);
-  border: 1px solid var(--border);
-  max-height: 90vh;
-  overflow-y: auto;
-}
-
-.modal__head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 16px;
-}
-
-.modal__close {
-  border: 1px solid var(--border);
-  background: var(--bg-alt);
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  cursor: pointer;
-  font-weight: 700;
-  color: var(--navy);
-}
-
-.code-box {
-  width: 100%;
-  min-height: 110px;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.8rem;
-  padding: 10px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-strong);
-  background: var(--bg-alt);
-  color: var(--navy);
-}
-
 /* Footer */
 .footer {
   background: var(--navy);
@@ -826,7 +733,7 @@ button, input, select, textarea {
 }
 
 @media (max-width: 640px) {
-  .grid-4, .grid-3, .grid-2, .hierarchy-tabs, .form-row {
+  .grid-4, .grid-3, .grid-2, .form-row {
     grid-template-columns: 1fr;
   }
   .hero__stats {

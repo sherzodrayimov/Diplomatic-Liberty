@@ -7,9 +7,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css?v=5">
-  <link rel="stylesheet" href="css/style.css?v=5">
-  <link rel="stylesheet" href="css/animations.css?v=5">
+  <link rel="stylesheet" href="css/variables.css?v=6">
+  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="css/animations.css?v=6">
 </head>
 <body>
   <div class="top-bar">
@@ -18,7 +18,6 @@
         <span class="top-bar__dot"></span>
         <span data-i18n="univRibbon">Jahon iqtisodiyoti va diplomatiya universiteti (JIDU / UWED) qoshidagi talabalar klubi</span>
       </div>
-      <span>Toshkent · 2026</span>
     </div>
   </div>
 
@@ -37,7 +36,7 @@
         <a href="#about" class="nav__link" data-i18n="navAbout">Missiya</a>
         <a href="#programs" class="nav__link" data-i18n="navPrograms">Yo'nalishlar</a>
         <a href="#ministries" class="nav__link" data-i18n="navMinistries">5 Vazirlik</a>
-        <a href="#team" class="nav__link" data-i18n="navTeam">Jamoa</a>
+        <a href="#team" class="nav__link" data-i18n="navTeam">Jamoamiz</a>
         <a href="#partners" class="nav__link" data-i18n="navPartners">Hamkorlar</a>
         <a href="#volunteer" class="nav__link" data-i18n="navVolunteer">Volontyorlik</a>
       </nav>
@@ -56,7 +55,7 @@
     <section id="home" class="hero">
       <div class="container hero__grid">
         <div class="hero__content">
-          <div class="hero__pill" data-i18n="heroPill">Rasmiy Talabalar Klubi · Toshkent, 2026</div>
+          <div class="hero__pill" data-i18n="heroPill">Rasmiy Talabalar Klubi</div>
           <h1 class="hero__title" data-i18n="heroTitle">Diplomatiya, <span>Bir Oila</span> va Talabalar Tashabbusi</h1>
           <p class="hero__subtitle" data-i18n="heroSubtitle">Talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan hamkorlik tarmog'ini yaratish platformasi.</p>
           <div class="hero__actions">
@@ -88,7 +87,6 @@
             <img class="emblem-card__img" src="assets/logos/diplomatic-liberty.jpg" alt="Diplomatic Liberty Gerbi" onerror="window.__dlFallbackLogo(this)">
           </div>
           <h2 class="emblem-card__title" data-i18n="emblemTitle">«Diplomatic Liberty»</h2>
-          <p class="emblem-card__meta" data-i18n="emblemMeta">Globus · Lavr novdalari · Ochiq kitob</p>
         </div>
       </div>
     </section>
@@ -137,28 +135,19 @@
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow" data-i18n="teamEyebrow">Boshqaruv va Jamoa</span>
-          <h2 class="section-title" data-i18n="teamTitle">Tashkiliy Tuzilma va Jamoa</h2>
-          <p class="section-desc" data-i18n="teamDesc">Nizom ilovasiga muvofiq Klubni Prezident va beshta vazirdan iborat Vazirlar Kengashi boshqaradi.</p>
+          <h2 class="section-title" data-i18n="teamTitle">Jamoamiz</h2>
+          <p class="section-desc" data-i18n="teamDesc">Klub faoliyatini Prezident va beshta yo'nalish bo'yicha mas'ul vazirlar jamoasi boshqaradi.</p>
         </div>
-
-        <div class="hierarchy-box">
-          <div class="hierarchy-tabs" id="hierarchyTabs"></div>
-          <div class="hierarchy-detail" id="hierarchyDetail"></div>
-        </div>
-
         <div class="grid-3" id="teamGrid"></div>
       </div>
     </section>
 
     <section id="partners" class="section">
       <div class="container">
-        <div class="partners-top">
-          <div class="section-header" style="margin-bottom:0;">
-            <span class="section-eyebrow" data-i18n="partEyebrow">Hamkorlarimiz</span>
-            <h2 class="section-title" data-i18n="partTitle">Talabalar Tashkilotlari bilan Hamkorlik</h2>
-            <p class="section-desc" data-i18n="partDesc">Hamkorlik tenglik, o'zaro hurmat va manfaat asosida quriladi; Klub hamkor tashkilotlar mustaqilligini hurmat qiladi.</p>
-          </div>
-          <button type="button" class="btn btn--outline" id="openPartnerModal" data-i18n="partAddBtn">+ Yangi hamkor yoki klub logosini qo'shish</button>
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="partEyebrow">Hamkorlarimiz</span>
+          <h2 class="section-title" data-i18n="partTitle">Talabalar Tashkilotlari bilan Hamkorlik</h2>
+          <p class="section-desc" data-i18n="partDesc">Hamkorlik tenglik, o'zaro hurmat va manfaat asosida quriladi; Klub hamkor tashkilotlar mustaqilligini hurmat qiladi.</p>
         </div>
         <div class="grid-2" id="partnersGrid"></div>
       </div>
@@ -248,32 +237,6 @@
     </section>
   </main>
 
-  <div class="modal" id="partnerModal">
-    <div class="modal__dialog">
-      <div class="modal__head">
-        <h3 class="card-title" style="margin:0;">Yangi Hamkor yoki Klub Logosini Qo'shish</h3>
-        <button type="button" class="modal__close" id="closePartnerModal">✕</button>
-      </div>
-      <form id="partnerForm">
-        <div class="form-group">
-          <label class="form-label">1. Logo rasmini tanlang (.png, .jpg, .svg)</label>
-          <input class="form-control" id="partnerLogoInput" type="file" accept="image/*">
-        </div>
-        <div class="form-group">
-          <label class="form-label">2. Tashkilot / Klub nomi *</label>
-          <input class="form-control" id="partnerNameInput" type="text" required placeholder="Masalan: UWED MUN Club">
-        </div>
-        <div class="form-group">
-          <label class="form-label">3. Hamkorlik yo'nalishi *</label>
-          <input class="form-control" id="partnerDescInput" type="text" required placeholder="Qo'shma loyihalar va forumlar bo'yicha hamkorlik.">
-        </div>
-        <button type="submit" class="btn btn--primary btn--sm" style="margin-bottom:14px;">Saytga qo'shish va kod olish</button>
-      </form>
-      <label class="form-label">Doimiy saqlash uchun tayyor kod (js/data.js):</label>
-      <textarea class="code-box" id="partnerCodeSnippet" readonly></textarea>
-    </div>
-  </div>
-
   <footer class="footer">
     <div class="container">
       <div class="footer__inner">
@@ -286,12 +249,12 @@
         </div>
         <a href="#volunteer" class="btn btn--primary btn--sm">Volontyor bo'lish</a>
       </div>
-      <p class="footer__copy">© 2026 «Diplomatic Liberty» talabalar klubi. Barcha huquqlar himoyalangan.</p>
+      <p class="footer__copy">© «Diplomatic Liberty» talabalar klubi. Barcha huquqlar himoyalangan.</p>
     </div>
   </footer>
 
-  <script src="js/data.js?v=5"></script>
-  <script src="js/main.js?v=5"></script>
-  <script src="js/animations.js?v=5"></script>
+  <script src="js/data.js?v=6"></script>
+  <script src="js/main.js?v=6"></script>
+  <script src="js/animations.js?v=6"></script>
 </body>
 </html>

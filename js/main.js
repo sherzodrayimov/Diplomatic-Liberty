@@ -29,7 +29,6 @@
 
   let currentLang = "uz";
   let currentFilter = "all";
-  let activeHierarchy = 0;
 
   function applyTranslations() {
     const dict = window.DL_DATA.i18n[currentLang];
@@ -106,38 +105,17 @@
     });
   }
 
-  function renderHierarchy() {
-    const tabsWrap = document.getElementById("hierarchyTabs");
-    const detailWrap = document.getElementById("hierarchyDetail");
-    if (!tabsWrap || !detailWrap) return;
-
-    const items = window.DL_DATA.hierarchy;
-    tabsWrap.innerHTML = items.map((h, i) => `
-      <button type="button" class="hierarchy-tab ${i === activeHierarchy ? "active" : ""}" data-idx="${i}">
-        <span class="hierarchy-tab__step">${h.step[currentLang]}</span>
-        <span class="hierarchy-tab__name">${h.name[currentLang]}</span>
-      </button>
-    `).join("");
-
-    detailWrap.textContent = items[activeHierarchy].detail[currentLang];
-
-    tabsWrap.querySelectorAll(".hierarchy-tab").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        activeHierarchy = Number(btn.dataset.idx);
-        renderHierarchy();
-      });
-    });
-  }
-
   function renderTeam() {
     const wrap = document.getElementById("teamGrid");
     if (!wrap) return;
     wrap.innerHTML = window.DL_DATA.team.map((member) => `
-      <article class="team-card">
-        <div>
-          <div class="team-card__avatar">${member.initials}</div>
-          <div class="team-card__role">${member.role[currentLang]}</div>
-          <h3 class="card-title">${member.name[currentLang]}</h3>
+      <article class="team-card ${member.lead ? "team-card--lead" : ""}">
+        <div class="team-card__photo-wrap">
+          <img class="team-card__photo" src="${member.photo}" alt="${member.role[currentLang]}" onerror="this.onerror=null;this.src='assets/team/demo-profile.svg';">
+        </div>
+        <div class="team-card__body">
+          <span class="team-card__role">${member.role[currentLang]}</span>
+          <h3 class="team-card__name">${member.name[currentLang]}</h3>
           <p class="card-text">${member.bio[currentLang]}</p>
         </div>
       </article>
@@ -166,7 +144,6 @@
     renderPrinciples();
     renderPrograms();
     renderMinistries();
-    renderHierarchy();
     renderTeam();
     renderPartners();
   }
@@ -174,13 +151,11 @@
   document.addEventListener("DOMContentLoaded", () => {
     renderAll();
 
-    // Header scroll shadow
     const header = document.querySelector(".header");
     window.addEventListener("scroll", () => {
       if (header) header.classList.toggle("is-scrolled", window.scrollY > 12);
     }, { passive: true });
 
-    // Mobile menu
     const menuBtn = document.getElementById("menuToggle");
     const nav = document.getElementById("mainNav");
     if (menuBtn && nav) {
@@ -188,7 +163,6 @@
       nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => nav.classList.remove("open")));
     }
 
-    // Language switch
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         currentLang = btn.dataset.lang;
@@ -196,7 +170,6 @@
       });
     });
 
-    // Program filters
     document.querySelectorAll(".filter-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         currentFilter = btn.dataset.filter;
@@ -205,7 +178,6 @@
       });
     });
 
-    // Volunteer form submit
     const volForm = document.getElementById("volunteerForm");
     const volSuccess = document.getElementById("volunteerSuccess");
     if (volForm && volSuccess) {
@@ -220,7 +192,6 @@
       });
     }
 
-    // Google Form link saver
     const gfInput = document.getElementById("googleFormUrlInput");
     const gfBtn = document.getElementById("saveGoogleFormBtn");
     const gfStatus = document.getElementById("googleFormStatus");
@@ -232,60 +203,6 @@
         localStorage.setItem("dl_google_form_url", val);
         if (gfStatus) {
           gfStatus.textContent = val ? "✓ Havola saqlandi." : "Havola tozalandi.";
-        }
-      });
-    }
-
-    // Partner Modal
-    const modal = document.getElementById("partnerModal");
-    const openModalBtn = document.getElementById("openPartnerModal");
-    const closeModalBtn = document.getElementById("closePartnerModal");
-    const partnerForm = document.getElementById("partnerForm");
-    const snippetBox = document.getElementById("partnerCodeSnippet");
-
-    if (modal && openModalBtn && closeModalBtn) {
-      openModalBtn.addEventListener("click", () => modal.classList.add("open"));
-      closeModalBtn.addEventListener("click", () => modal.classList.remove("open"));
-      modal.addEventListener("click", (e) => {
-        if (e.target === modal) modal.classList.remove("open");
-      });
-    }
-
-    if (partnerForm) {
-      partnerForm.addEventListener("submit", (e) => {
-        e.preventDefault();
-        const name = document.getElementById("partnerNameInput").value.trim();
-        const desc = document.getElementById("partnerDescInput").value.trim();
-        const fileInput = document.getElementById("partnerLogoInput");
-        const file = fileInput && fileInput.files && fileInput.files[0];
-
-        const addPartnerItem = (logoSrc, fileName) => {
-          const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "-") || "partner";
-          window.DL_DATA.partners.push({
-            id: slug,
-            logo: logoSrc,
-            tag: { uz: "Hamkor Klub", en: "Partner Club" },
-            name: { uz: name, en: name },
-            description: { uz: desc, en: desc }
-          });
-          renderPartners();
-          if (snippetBox) {
-            snippetBox.value = `{
-  id: "${slug}",
-  logo: "assets/logos/${fileName}",
-  tag: { uz: "Hamkor Klub", en: "Partner Club" },
-  name: { uz: "${name}", en: "${name}" },
-  description: { uz: "${desc}", en: "${desc}" }
-}`;
-          }
-        };
-
-        if (file) {
-          const reader = new FileReader();
-          reader.onload = () => addPartnerItem(reader.result, file.name);
-          reader.readAsDataURL(file);
-        } else {
-          addPartnerItem("assets/logos/logo-placeholder.svg", "yangi-logo.png");
         }
       });
     }
