@@ -345,7 +345,7 @@ window.DL_DATA = {
       lead: true,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Klub Prezidenti", en: "Club President" },
-      name: { uz: "Tursunov Salohiddin", en: "Salohiddin Tursunov" },
+      name: { uz: "Salohiddin Tursunov", en: "Salohiddin Tursunov" },
       bio: {
         uz: "Vazirlar Kengashi raisi, umumiy strategiya va Universitet ma'muriyati bilan hamkorlik.",
         en: "Chair of the Council of Ministers, overall strategy and university liaison."
@@ -355,7 +355,7 @@ window.DL_DATA = {
       lead: false,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Sport va tadbirlar vaziri", en: "Minister of Sports & Events" },
-      name: { uz: "Kattaqulov Jamsher", en: "Jamsher Kattaqulov" },
+      name: { uz: "Jamsher Kattaqulov", en: "Jamsher Kattaqulov" },
       bio: {
         uz: "Turnirlar, madaniy-sport tadbirlari va tadbirlar xavfsizligi mas'uli.",
         en: "Leads sports tournaments, major club events, and venue coordination."
@@ -365,7 +365,7 @@ window.DL_DATA = {
       lead: false,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Madaniyat va yoshlar ishlari vaziri", en: "Minister of Culture & Youth Affairs" },
-      name: { uz: "Samira Gaziyeva", en: "Samira Gaziyeva" },
+      name: { uz: "Samira Gaziyeva ", en: "Samira Gaziyeva" },
       bio: {
         uz: "Kitobxonlik, intellektual loyihalar va talabalar tashabbuslari reestri mas'uli.",
         en: "Leads reading clubs, intellectual evenings, and the campus proposals registry."
@@ -375,7 +375,7 @@ window.DL_DATA = {
       lead: false,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Media va raqamli ishlar vaziri", en: "Minister of Media & Digital Affairs" },
-      name: { uz: "Ismoilov Isroil", en: "Isroil Ismoilov" },
+      name: { uz: "Isroil Ismoilov", en: "Isroil Ismoilov" },
       bio: {
         uz: "Rasmiy media kanallar, brending, veb-sayt va raqamli arxiv mas'uli.",
         en: "Leads official media channels, branding, website, and digital archives."
@@ -385,7 +385,7 @@ window.DL_DATA = {
       lead: false,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Tashqi ishlar vaziri", en: "Minister of Foreign Affairs" },
-      name: { uz: "Rayimov Sherzod", en: "Sherzod Rayimov" },
+      name: { uz: "Sherzod Rayimov", en: "Sherzod Rayimov" },
       bio: {
         uz: "Universitetlararo aloqalar, memorandumlar va delegatsiyalar protokoli mas'uli.",
         en: "Leads inter-university partnerships, memoranda, and delegation protocol."
@@ -395,7 +395,7 @@ window.DL_DATA = {
       lead: false,
       photo: "assets/team/demo-profile.svg",
       role: { uz: "Moliya va rivojlanish vaziri", en: "Minister of Finance & Development" },
-      name: { uz: "Baxodirov Abdurashid", en: "Abdurashid Baxodirov" },
+      name: { uz: "Abdurashid Baxodirov", en: "Abdurashid Baxodirov" },
       bio: {
         uz: "Ochiq kirim-chiqim reestri, grantlar va rivojlanish rejasi mas'uli.",
         en: "Leads transparent financial reporting, grants, and long-term growth."
@@ -406,7 +406,7 @@ window.DL_DATA = {
     {
       id: "jidu-yi",
       logo: "assets/logos/jidu-yoshlar-ittifoqi.png",
-      tag: { uz: "Rasmiy Hamkor", en: "Official Partner" },
+      tag: { uz: "Rasmiy hamkor", en: "Official Partner" },
       name: { uz: "JIDU Yoshlar Ittifoqi", en: "UWED Youth Union" },
       description: {
         uz: "Jahon iqtisodiyoti va diplomatiya universiteti talabalarining yirik tashabbuslari, ma'naviy-ma'rifiy va yoshlar loyihalarida yaqin hamkor.",
