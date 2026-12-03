@@ -1,35 +1,54 @@
-/* === DIPLOMATIC LIBERTY — RANG PALITRASI VA SHRIFTLAR === */
+/* === DIPLOMATIC LIBERTY — UI/UX RANG PALITRASI VA SOYALAR TIZIMI === */
 :root {
+  /* Asosiy brend ranglari (Gerb palitrasi) */
   --navy: #0B1F3A;
-  --navy-deep: #071426;
-  --navy-light: #16325B;
+  --navy-deep: #071427;
+  --navy-light: #16345E;
   --burgundy: #6E1D2F;
   --burgundy-dark: #521321;
   --gold: #C5A059;
-  --gold-light: #DFC286;
+  --gold-light: #DFC389;
   --gold-soft: rgba(197, 160, 89, 0.14);
 
+  /* Yuzalar va fon ohanglari */
   --bg-white: #FFFFFF;
-  --bg-ivory: #FAF9F6;
-  --bg-alt: #F4F6FA;
-  --surface: #FFFFFF;
+  --bg-pearl: #FAFBFD;
+  --bg-alt: #F3F6FB;
+  --surface: rgba(255, 255, 255, 0.94);
 
+  /* Matn ierarxiyasi */
   --text-main: #0B1F3A;
   --text-body: #334155;
   --text-muted: #64748B;
 
-  --border: #E2E8F0;
-  --border-strong: #CBD5E1;
+  /* Chegaralar va oltin aksentlar */
+  --border: rgba(11, 31, 58, 0.09);
+  --border-strong: rgba(11, 31, 58, 0.18);
+  --border-gold: rgba(197, 160, 89, 0.42);
 
-  --shadow-sm: 0 2px 10px rgba(11, 31, 58, 0.04);
-  --shadow-md: 0 14px 34px -10px rgba(11, 31, 58, 0.10);
-  --shadow-lg: 0 24px 54px -14px rgba(11, 31, 58, 0.18);
+  /* Ko'p qatlamli realistik soyalar (Navy-tinted elevation) */
+  --shadow-sm:
+    0 1px 2px rgba(11, 31, 58, 0.04),
+    0 6px 16px -4px rgba(11, 31, 58, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --shadow-md:
+    0 4px 10px -2px rgba(11, 31, 58, 0.05),
+    0 18px 36px -10px rgba(11, 31, 58, 0.11),
+    inset 0 1px 0 rgba(255, 255, 255, 0.98);
+  --shadow-lg:
+    0 10px 22px -4px rgba(11, 31, 58, 0.07),
+    0 28px 56px -14px rgba(11, 31, 58, 0.16),
+    0 0 0 1px rgba(197, 160, 89, 0.28);
+  --shadow-cta:
+    0 4px 10px rgba(110, 29, 47, 0.20),
+    0 12px 24px -6px rgba(110, 29, 47, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
 
-  --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 24px;
+  --radius-sm: 9px;
+  --radius-md: 15px;
+  --radius-lg: 22px;
 
-  --font-serif: "Playfair Display", "Georgia", serif;
-  --font-sans: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Merriweather", "Georgia", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }

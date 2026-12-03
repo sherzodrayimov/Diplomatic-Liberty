@@ -5,29 +5,25 @@ window.DL_DATA = {
   i18n: {
     uz: {
       univRibbon: "Jahon iqtisodiyoti va diplomatiya universiteti (JIDU / UWED) qoshidagi talabalar klubi",
-      topBarTag: "UWED · Tashkent",
       navHome: "Bosh sahifa",
-      navEvents: "Tadbirlar",
       navPrograms: "Yo'nalishlar",
+      navEvents: "Tadbirlar",
       navTeam: "Jamoamiz",
       navPartners: "Hamkorlar",
-      heroPill: "Yaqinlashayotgan tadbir: Talant Show · JIDU, A-faollar zali",
-      heroTitle: "Diplomatiya, <span>Hamjihatlik</span> va Talabalar Tashabbusi",
+      heroPill: "Rasmiy Talabalar Klubi",
+      heroTitle: "Diplomatiya, <span>Bir Oila</span> va Talabalar Tashabbusi",
       heroSubtitle: "Talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan hamkorlik tarmog'ini yaratish platformasi.",
-      heroBtnEvents: "Talant Show'ga yozilish",
-      heroBtnExplore: "Yo'nalishlarni ko'rish",
-      hl1Val: "JIDU / UWED",
-      hl1Label: "Rasmiy Talabalar Klubi",
-      hl2Val: "9 Yo'nalish",
-      hl2Label: "Diplomatiya, IT, Madaniyat va Sport",
-      hl3Val: "Talant Show",
-      hl3Label: "Yaqinlashayotgan Katta Tadbir",
+      heroBtnEvents: "Tadbirlarda ishtirok etish",
+      heroBtnExplore: "Yo'nalishlar bilan tanishish",
+      stat1Num: "9",
+      stat1Label: "Faoliyat Yo'nalishi",
+      stat2Num: "6",
+      stat2Label: "Boshqaruv Jamoasi",
+      stat3Num: "JIDU",
+      stat3Label: "Rasmiy Platforma",
+      stat4Num: "100%",
+      stat4Label: "Ochiq Hamkorlik",
       emblemTitle: "«Diplomatic Liberty»",
-      emblemCaption: "UWED Student Club",
-      eventsEyebrow: "Upcoming Events",
-      eventsTitle: "Yaqinlashib Kelayotgan Tadbir",
-      eventsDesc: "Klubimiz tomonidan tashkil etilayotgan eng yaqin tadbir bilan tanishing va ishtirokchi sifatida ro'yxatdan o'ting.",
-      eventParticipateBtn: "Ishtirok etish →",
       progEyebrow: "Faoliyat Yo'nalishlari",
       progTitle: "Klubning Asosiy Faoliyat Yo'nalishlari",
       progDesc: "Diplomatik amaliyotdan tortib kampus tashabbuslari va sport turnirlarigacha bo'lgan barcha yo'nalishlarni ko'rib chiqing.",
@@ -36,6 +32,10 @@ window.DL_DATA = {
       filterSkills: "Tillar va IT",
       filterCampus: "Kampus Tashabbuslari",
       filterCulture: "Kitobxonlik va Sport",
+      eventsEyebrow: "Upcoming Events",
+      eventsTitle: "Yaqinlashib Kelayotgan Tadbirlar",
+      eventsDesc: "Klubimiz tomonidan tashkil etilayotgan eng yaqin tadbir bilan tanishing va ishtirokchi sifatida ro'yxatdan o'ting.",
+      eventParticipateBtn: "Ishtirok etish →",
       teamEyebrow: "Boshqaruv va Jamoa",
       teamTitle: "Jamoamiz",
       teamDesc: "Klub faoliyatini Prezident va yo'nalishlar bo'yicha mas'ul rahbarlar jamoasi boshqaradi.",
@@ -44,11 +44,8 @@ window.DL_DATA = {
       partDesc: "Hamkorlik tenglik, o'zaro hurmat va manfaat asosida quriladi; Klub hamkor tashkilotlar mustaqilligini hurmat qiladi.",
       regEyebrow: "Onlayn Ro'yxatdan O'tish",
       regTitle: "Tadbirga Ishtirokchi Sifatida Yozilish",
-      regDesc: "Ma'lumotlaringizni qoldiring — arizangiz darhol qabul qilinadi va tadbir vaqti aniqlangach sizga xabar beriladi.",
-      step1: "Tadbirni tanlang va shaxsiy ma'lumotlaringizni kiriting",
-      step2: "Arizangiz avtomatik ravishda tashkilotchilar bazasiga tushadi",
-      step3: "Aniq sana va vaqt tasdiqlangach Telegram orqali xabar olasiz",
-      lblEventSelect: "Tadbirni tanlang *",
+      regDesc: "O'zingiz qiziqqan tadbirni tanlang va ishtirokchi sifatida ro'yxatdan o'ting.",
+      lblEventSelect: "Qaysi tadbirda ishtirok etmoqchisiz? *",
       lblName: "To'liq ism-familiyangiz (F.I.Sh.) *",
       lblFaculty: "Fakultet / OTM *",
       lblCourse: "Bosqich (Kurs) *",
@@ -56,33 +53,29 @@ window.DL_DATA = {
       lblNote: "Qo'shimcha savol yoki taklifingiz (ixtiyoriy)",
       btnSubmit: "Ishtirok etish uchun ro'yxatdan o'tish",
       successMsg: "✓ Ro'yxatdan o'tishingiz muvaffaqiyatli qabul qilindi! Tadbir tafsilotlari tez orada sizga yuboriladi.",
-      footerBtnEvents: "Talant Show'ga yozilish"
+      footerBtnEvents: "Tadbirlar"
     },
     en: {
       univRibbon: "Student Club under the University of World Economy and Diplomacy (UWED)",
-      topBarTag: "UWED · Tashkent",
       navHome: "Home",
-      navEvents: "Upcoming Events",
       navPrograms: "Programs",
+      navEvents: "Upcoming Events",
       navTeam: "Our Team",
       navPartners: "Partners",
-      heroPill: "Upcoming Event: Talant Show · UWED, Assembly Hall A",
-      heroTitle: "Diplomacy, <span>Unity</span> & Student Initiative",
+      heroPill: "Official Student Club",
+      heroTitle: "Diplomacy, <span>One Family</span> & Student Initiative",
       heroSubtitle: "A student-led platform dedicated to meaningful extracurricular life, unlocking university opportunities, and building respectful inter-university cooperation.",
-      heroBtnEvents: "Register for Talant Show",
+      heroBtnEvents: "Participate in Events",
       heroBtnExplore: "Explore Programs",
-      hl1Val: "JIDU / UWED",
-      hl1Label: "Official Student Club",
-      hl2Val: "9 Areas",
-      hl2Label: "Diplomacy, IT, Culture & Sports",
-      hl3Val: "Talant Show",
-      hl3Label: "Upcoming Flagship Event",
+      stat1Num: "9",
+      stat1Label: "Focus Areas",
+      stat2Num: "6",
+      stat2Label: "Leadership Team",
+      stat3Num: "UWED",
+      stat3Label: "Official Platform",
+      stat4Num: "100%",
+      stat4Label: "Open Cooperation",
       emblemTitle: "«Diplomatic Liberty»",
-      emblemCaption: "UWED Student Club",
-      eventsEyebrow: "Upcoming Events",
-      eventsTitle: "Upcoming Club Event",
-      eventsDesc: "Discover our upcoming flagship event and register to participate.",
-      eventParticipateBtn: "Participate →",
       progEyebrow: "Focus Areas",
       progTitle: "Core Areas of Activity",
       progDesc: "Explore our programs ranging from diplomatic protocol and debates to campus initiatives and sports tournaments.",
@@ -91,6 +84,10 @@ window.DL_DATA = {
       filterSkills: "Languages & IT",
       filterCampus: "Campus Initiatives",
       filterCulture: "Reading & Sports",
+      eventsEyebrow: "Upcoming Events",
+      eventsTitle: "Upcoming Club Events",
+      eventsDesc: "Discover our upcoming event and register as a participant.",
+      eventParticipateBtn: "Participate →",
       teamEyebrow: "Governance & Team",
       teamTitle: "Our Team",
       teamDesc: "The Club is led by the President and a dedicated team of coordinators overseeing key directions.",
@@ -99,11 +96,8 @@ window.DL_DATA = {
       partDesc: "Partnerships are built on equality, mutual respect, and shared benefit while respecting each organization's autonomy.",
       regEyebrow: "Online Registration",
       regTitle: "Register as an Event Participant",
-      regDesc: "Submit your details below — your registration is recorded instantly and we will notify you once the exact schedule is announced.",
-      step1: "Select the event and fill in your personal details",
-      step2: "Your registration is sent directly to the organizing team",
-      step3: "Receive event updates via Telegram once the schedule is set",
-      lblEventSelect: "Select Event *",
+      regDesc: "Select an upcoming event and submit your details to reserve your seat.",
+      lblEventSelect: "Which event would you like to attend? *",
       lblName: "Full Name *",
       lblFaculty: "Faculty / University *",
       lblCourse: "Year of Study *",
@@ -111,12 +105,11 @@ window.DL_DATA = {
       lblNote: "Questions or comments (optional)",
       btnSubmit: "Register to Participate",
       successMsg: "✓ Your registration has been received! Event details will be sent to you shortly.",
-      footerBtnEvents: "Register for Talant Show"
+      footerBtnEvents: "Upcoming Events"
     }
   },
   programs: [
     {
-      num: "01",
       cat: "diplomacy",
       tag: { uz: "Diplomatiya", en: "Diplomacy" },
       title: { uz: "Munozara va Muzokara Klublari", en: "Debate & Negotiation Labs" },
@@ -126,7 +119,6 @@ window.DL_DATA = {
       }
     },
     {
-      num: "02",
       cat: "diplomacy",
       tag: { uz: "Protokol", en: "Protocol" },
       title: { uz: "Diplomatik Protokol va Etiket", en: "Diplomatic Protocol & Etiquette" },
@@ -136,7 +128,6 @@ window.DL_DATA = {
       }
     },
     {
-      num: "03",
       cat: "diplomacy",
       tag: { uz: "Hamkorlik", en: "Cooperation" },
       title: { uz: "Universitetlararo Forumlar", en: "Inter-University Forums" },
@@ -146,7 +137,6 @@ window.DL_DATA = {
       }
     },
     {
-      num: "04",
       cat: "skills",
       tag: { uz: "Tillar", en: "Languages" },
       title: { uz: "Xorijiy Tillar Amaliyoti", en: "Foreign Language Practice" },
@@ -156,7 +146,6 @@ window.DL_DATA = {
       }
     },
     {
-      num: "05",
       cat: "skills",
       tag: { uz: "Texnologiya", en: "Technology" },
       title: { uz: "Axborot Texnologiyalari (IT)", en: "Information Technology (IT)" },
@@ -166,7 +155,6 @@ window.DL_DATA = {
       }
     },
     {
-      num: "06",
       cat: "campus",
       tag: { uz: "Kampus", en: "Campus" },
       title: { uz: "Yashirin Imkoniyatlarni Ishga Tushirish", en: "Activating Campus Opportunities" },
@@ -176,7 +164,6 @@ window.DL_DATA = {
       }
     },
     {
-      num: "07",
       cat: "campus",
       tag: { uz: "Tashabbus", en: "Initiative" },
       title: { uz: "Talabalar Ovozi va Tashabbuslar", en: "Student Voice & Initiatives" },
@@ -186,7 +173,6 @@ window.DL_DATA = {
       }
     },
     {
-      num: "08",
       cat: "culture",
       tag: { uz: "Kitobxonlik", en: "Reading" },
       title: { uz: "Kitobxonlik va Intellektual Kechalar", en: "Book Club & Intellectual Evenings" },
@@ -196,7 +182,6 @@ window.DL_DATA = {
       }
     },
     {
-      num: "09",
       cat: "culture",
       tag: { uz: "Sport", en: "Sports" },
       title: { uz: "Sport Turnirlari va Sog'lom Hayot", en: "Sports Tournaments & Wellness" },
@@ -215,12 +200,8 @@ window.DL_DATA = {
         uz: "Talant Show",
         en: "Talant Show"
       },
-      posterSub: {
-        uz: "«DIPLOMATIC LIBERTY» MAXSUS LOYIHASI",
-        en: "«DIPLOMATIC LIBERTY» SPECIAL SHOWCASE"
-      },
       description: {
-        uz: "Talabalarning ijodiy qobiliyatlari, sahna mahorati va noyob iste'dodlarini namoyish etuvchi katta shou-kecha. Ishtirokchi yoki tomoshabin sifatida hoziroq ro'yxatdan o'ting!",
+        uz: "Talabalarning ijodiy qobiliyatlari, sahna mahorati va noyob iste'dodlarini namoyish etuvchi katta shou-kecha. Ishtirokchi yoki tomoshabin sifatida ro'yxatdan o'ting!",
         en: "A grand showcase celebrating students' creative talents, stage performance, and unique skills. Register now to participate!"
       },
       location: { uz: "JIDU, A-faollar zali", en: "UWED, Assembly Hall A" }
@@ -229,8 +210,7 @@ window.DL_DATA = {
   team: [
     {
       lead: true,
-      initials: "TS",
-      photo: "assets/team/president.jpg",
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Klub Prezidenti", en: "Club President" },
       name: { uz: "Tursunov Salohiddin", en: "Salohiddin Tursunov" },
       bio: {
@@ -240,8 +220,7 @@ window.DL_DATA = {
     },
     {
       lead: false,
-      initials: "KJ",
-      photo: "assets/team/sports.jpg",
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Sport va tadbirlar", en: "Sports & Events" },
       name: { uz: "Kattaqulov Jamsher", en: "Jamsher Kattaqulov" },
       bio: {
@@ -251,8 +230,7 @@ window.DL_DATA = {
     },
     {
       lead: false,
-      initials: "SG",
-      photo: "assets/team/culture.jpg",
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Madaniyat va yoshlar ishlari", en: "Culture & Youth Affairs" },
       name: { uz: "Samira Gaziyeva", en: "Samira Gaziyeva" },
       bio: {
@@ -262,8 +240,7 @@ window.DL_DATA = {
     },
     {
       lead: false,
-      initials: "II",
-      photo: "assets/team/media.jpg",
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Media va raqamli ishlar", en: "Media & Digital Affairs" },
       name: { uz: "Ismoilov Isroil", en: "Isroil Ismoilov" },
       bio: {
@@ -273,8 +250,7 @@ window.DL_DATA = {
     },
     {
       lead: false,
-      initials: "RS",
-      photo: "assets/team/foreign.jpg",
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Tashqi ishlar", en: "Foreign Affairs" },
       name: { uz: "Rayimov Sherzod", en: "Sherzod Rayimov" },
       bio: {
@@ -284,8 +260,7 @@ window.DL_DATA = {
     },
     {
       lead: false,
-      initials: "BA",
-      photo: "assets/team/finance.jpg",
+      photo: "assets/team/demo-profile.svg",
       role: { uz: "Moliya va rivojlanish", en: "Finance & Development" },
       name: { uz: "Baxodirov Abdurashid", en: "Abdurashid Baxodirov" },
       bio: {

@@ -14,7 +14,7 @@
     const initials = (label || "DL").split(/\s+/).slice(0, 3).map(w => w[0] || "").join("").toUpperCase();
     return "data:image/svg+xml;utf8," + encodeURIComponent(
       `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 90">
-        <rect x="4" y="4" width="212" height="82" rx="12" fill="#F4F6FA" stroke="#CBD5E1" stroke-width="2"/>
+        <rect x="4" y="4" width="212" height="82" rx="12" fill="#F3F6FB" stroke="#CBD5E1" stroke-width="2"/>
         <circle cx="48" cy="45" r="24" fill="#0B1F3A"/>
         <text x="48" y="51" text-anchor="middle" fill="#C5A059" font-family="Georgia,serif" font-weight="bold" font-size="16">${initials}</text>
         <text x="86" y="49" fill="#0B1F3A" font-family="sans-serif" font-weight="bold" font-size="13">${(label || "Partner").slice(0, 22)}</text>
@@ -47,10 +47,27 @@
     });
   }
 
+  function renderPrograms() {
+    const wrap = document.getElementById("programsGrid");
+    if (!wrap) return;
+    const list = window.DL_DATA.programs.filter((item) => currentFilter === "all" || item.cat === currentFilter);
+    wrap.innerHTML = list.map((item) => `
+      <article class="program-card">
+        <div>
+          <span class="badge-tag">${item.tag[currentLang]}</span>
+          <h3 class="card-title">${item.title[currentLang]}</h3>
+          <p class="card-text">${item.text[currentLang]}</p>
+        </div>
+      </article>
+    `).join("");
+  }
+
   function renderEvents() {
-    const wrap = document.getElementById("eventsSpotlightWrap");
+    const wrap = document.getElementById("eventsGrid");
     const select = document.getElementById("regEventSelect");
     const btnText = window.DL_DATA.i18n[currentLang].eventParticipateBtn;
+    const locLabel = currentLang === "uz" ? "Manzil:" : "Location:";
+    const timeLabel = currentLang === "uz" ? "Vaqt:" : "Time:";
 
     if (select) {
       const prevVal = select.value;
@@ -62,31 +79,22 @@
 
     if (!wrap) return;
     wrap.innerHTML = window.DL_DATA.events.map((ev) => `
-      <article class="event-spotlight">
-        <div class="event-spotlight__visual">
-          <span class="event-spotlight__badge">✦ ${ev.date[currentLang]}</span>
-          <div>
-            <p class="event-spotlight__poster-sub">${ev.posterSub[currentLang]}</p>
-            <h3 class="event-spotlight__poster-title">${ev.title[currentLang]}</h3>
+      <article class="event-card">
+        <div>
+          <div class="event-card__top">
+            <span class="event-card__date">${ev.date[currentLang]}</span>
+            <span class="badge-tag" style="margin-bottom:0;">${ev.category[currentLang]}</span>
           </div>
-          <div style="font-size:0.86rem;color:rgba(255,255,255,0.85);">
-            📍 ${ev.location[currentLang]}
-          </div>
-        </div>
-        <div class="event-spotlight__body">
-          <span class="badge-tag" style="margin-bottom:14px;">${ev.category[currentLang]}</span>
-          <h3 class="event-spotlight__title">${ev.title[currentLang]}</h3>
-          <p class="event-spotlight__desc">${ev.description[currentLang]}</p>
-          <div class="event-meta-pills">
-            <span class="event-meta-pill">📍 ${ev.location[currentLang]}</span>
-            <span class="event-meta-pill">🗓 ${ev.date[currentLang]}</span>
-          </div>
-          <div>
-            <button type="button" class="btn btn--primary js-participate-event" data-event="${ev.id}">
-              ${btnText}
-            </button>
+          <h3 class="card-title">${ev.title[currentLang]}</h3>
+          <p class="card-text">${ev.description[currentLang]}</p>
+          <div class="event-card__meta">
+            <span><strong>${locLabel}</strong> ${ev.location[currentLang]}</span>
+            <span><strong>${timeLabel}</strong> ${ev.date[currentLang]}</span>
           </div>
         </div>
+        <button type="button" class="btn btn--primary btn--sm js-participate-event" data-event="${ev.id}">
+          ${btnText}
+        </button>
       </article>
     `).join("");
 
@@ -99,53 +107,13 @@
     });
   }
 
-  function renderPrograms() {
-    const wrap = document.getElementById("programsGrid");
-    if (!wrap) return;
-    const list = window.DL_DATA.programs.filter((item) => currentFilter === "all" || item.cat === currentFilter);
-    wrap.innerHTML = list.map((item) => `
-      <article class="program-card">
-        <div>
-          <div class="program-card__top">
-            <span class="badge-tag">${item.tag[currentLang]}</span>
-            <span class="program-card__num">${item.num}</span>
-          </div>
-          <h3 class="card-title">${item.title[currentLang]}</h3>
-          <p class="card-text">${item.text[currentLang]}</p>
-        </div>
-      </article>
-    `).join("");
-  }
-
   function renderTeam() {
-    const leadWrap = document.getElementById("teamLeadWrap");
-    const gridWrap = document.getElementById("teamGrid");
-    if (!gridWrap) return;
-
-    const leadMember = window.DL_DATA.team.find((m) => m.lead);
-    const otherMembers = window.DL_DATA.team.filter((m) => !m.lead);
-
-    if (leadWrap && leadMember) {
-      leadWrap.innerHTML = `
-        <article class="team-lead-card">
-          <div class="team-card__media">
-            <div class="team-card__monogram">${leadMember.initials}</div>
-            <img class="team-card__photo" src="${leadMember.photo}" alt="${leadMember.name[currentLang]}" onerror="this.remove()">
-          </div>
-          <div class="team-card__body">
-            <span class="team-card__role">${leadMember.role[currentLang]}</span>
-            <h3 class="team-card__name">${leadMember.name[currentLang]}</h3>
-            <p class="card-text">${leadMember.bio[currentLang]}</p>
-          </div>
-        </article>
-      `;
-    }
-
-    gridWrap.innerHTML = otherMembers.map((member) => `
-      <article class="team-card">
-        <div class="team-card__media">
-          <div class="team-card__monogram">${member.initials}</div>
-          <img class="team-card__photo" src="${member.photo}" alt="${member.name[currentLang]}" onerror="this.remove()">
+    const wrap = document.getElementById("teamGrid");
+    if (!wrap) return;
+    wrap.innerHTML = window.DL_DATA.team.map((member) => `
+      <article class="team-card ${member.lead ? "team-card--lead" : ""}">
+        <div class="team-card__photo-wrap">
+          <img class="team-card__photo" src="${member.photo}" alt="${member.role[currentLang]}" onerror="this.onerror=null;this.src='assets/team/demo-profile.svg';">
         </div>
         <div class="team-card__body">
           <span class="team-card__role">${member.role[currentLang]}</span>
@@ -165,7 +133,7 @@
           <div class="partner-card__logo-wrap">
             <img class="partner-card__logo" src="${p.logo}" alt="${p.name[currentLang]}" onerror="window.__dlFallbackLogo(this, '${p.name.en.replace(/'/g, "")}')">
           </div>
-          <span class="badge-tag" style="margin-bottom:12px;">${p.tag[currentLang]}</span>
+          <span class="badge-tag">${p.tag[currentLang]}</span>
           <h3 class="card-title">${p.name[currentLang]}</h3>
           <p class="card-text">${p.description[currentLang]}</p>
         </div>
@@ -175,8 +143,8 @@
 
   function renderAll() {
     applyTranslations();
-    renderEvents();
     renderPrograms();
+    renderEvents();
     renderTeam();
     renderPartners();
   }
