@@ -1,48 +1,32 @@
-/* ==========================================================================
-   DIPLOMATIC LIBERTY — RANG VA DIZAYN O'ZGARUVCHILARI (VARIABLES)
-   VS Code da ranglar yoki shriftlarni o'zgartirish uchun shu faylni tahrirlang.
-   ========================================================================== */
-
+/* === DIPLOMATIC LIBERTY — RANG PALITRASI VA O'ZGARUVCHILAR === */
 :root {
-  /* Asosiy diplomatik ranglar */
-  --color-bg: #FFFFFF;
-  --color-surface: #F8FAFC;
-  --color-surface-alt: #F1F5F9;
-  --color-border: #E2E8F0;
-  --color-border-strong: #CBD5E1;
+  --navy: #0B1F3A;
+  --navy-light: #16325B;
+  --burgundy: #6E1D2F;
+  --burgundy-dark: #541423;
+  --gold: #C5A059;
+  --gold-soft: rgba(197, 160, 89, 0.16);
 
-  /* Brend ranglari */
-  --color-navy: #0B1F3A;          /* Asosiy to'q ko'k (sarlavhalar, navigatsiya, futer) */
-  --color-navy-mid: #132F56;      /* O'rta to'q ko'k (gradientlar uchun) */
-  --color-navy-light: #1D4273;    /* Ochiroq to'q ko'k (hover holatlari uchun) */
-  --color-burgundy: #6E1D2F;      /* Qirollik bordosi (asosiy tugmalar va urg'u) */
-  --color-burgundy-dark: #521321; /* Bordo hover holati */
-  --color-gold: #C5A059;          /* Nafis oltin hoshiya */
-  --color-gold-soft: rgba(197, 160, 89, 0.16);
+  --bg-white: #FFFFFF;
+  --bg-alt: #F6F8FB;
+  --surface: #FFFFFF;
 
-  /* Matn ranglari */
-  --color-text: #0F172A;
-  --color-text-muted: #475569;
-  --color-text-light: #64748B;
-  --color-white: #FFFFFF;
+  --text-main: #0B1F3A;
+  --text-body: #334155;
+  --text-muted: #64748B;
 
-  /* Tipografika (Shriftlar) */
-  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --border: #E2E8F0;
+  --border-strong: #CBD5E1;
 
-  /* O'lchamlar va soyalar */
-  --container-max: 1200px;
+  --shadow-sm: 0 2px 8px rgba(11, 31, 58, 0.05);
+  --shadow-md: 0 10px 28px -8px rgba(11, 31, 58, 0.10);
+  --shadow-lg: 0 20px 44px -12px rgba(11, 31, 58, 0.16);
+
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
-  --radius-full: 9999px;
 
-  --shadow-xs: 0 1px 3px rgba(11, 31, 58, 0.04);
-  --shadow-sm: 0 4px 14px rgba(11, 31, 58, 0.06);
-  --shadow-md: 0 14px 32px rgba(11, 31, 58, 0.09);
-  --shadow-lg: 0 24px 52px rgba(11, 31, 58, 0.14);
-
-  /* Animatsiya tezligi */
-  --transition-fast: 0.22s cubic-bezier(0.22, 1, 0.36, 1);
-  --transition-smooth: 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  --font-serif: "Merriweather", "Georgia", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }

@@ -1,418 +1,199 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diplomatic Liberty</title>
-  <meta name="description" content="Jahon iqtisodiyoti va diplomatiya universiteti qoshidagi «Diplomatic Liberty» talabalar klubi rasmiy veb-sayti." />
-  <link rel="icon" type="image/jpeg" href="assets/logos/diplomatic-liberty.jpg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diplomatic Liberty — JIDU Talabalar Klubi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/animations.css?v=5">
 </head>
 <body>
-  <div class="scroll-progress" id="scrollProgress"></div>
-
   <div class="top-bar">
     <div class="container top-bar__inner">
       <div class="top-bar__badge">
         <span class="top-bar__dot"></span>
-        <span data-uz="JAHON IQTISODIYOTI VA DIPLOMATIYA UNIVERSITETI QOSHIDAGI TALABALAR KLUBI"
-              data-en="STUDENT CLUB AT THE UNIVERSITY OF WORLD ECONOMY AND DIPLOMACY">
-          JAHON IQTISODIYOTI VA DIPLOMATIYA UNIVERSITETI QOSHIDAGI TALABALAR KLUBI
-        </span>
+        <span data-i18n="univRibbon">Jahon iqtisodiyoti va diplomatiya universiteti (JIDU / UWED) qoshidagi talabalar klubi</span>
       </div>
-      <div class="top-bar__loc" data-uz="Toshkent • Ochiq talabalar tashabbusi" data-en="Tashkent • Open Student Initiative">
-        Toshkent • Ochiq talabalar tashabbusi
-      </div>
+      <span>Toshkent · 2026</span>
     </div>
   </div>
 
-  <header class="navbar" id="navbar">
-    <div class="container navbar__inner">
+  <header class="header">
+    <div class="container header__inner">
       <a href="#home" class="brand">
-        <img src="assets/logos/diplomatic-liberty.jpg" alt="Diplomatic Liberty Logotipi" class="brand__logo" />
-        <div class="brand__text">
-          <span class="brand__name">DIPLOMATIC LIBERTY</span>
-          <span class="brand__sub">UWED • JIDU</span>
-        </div>
+        <img class="brand__logo" src="assets/logos/diplomatic-liberty.jpg" alt="Diplomatic Liberty" onerror="window.__dlFallbackLogo(this)">
+        <span class="brand__text">
+          <span class="brand__title">Diplomatic Liberty</span>
+          <span class="brand__sub">UWED Student Club</span>
+        </span>
       </a>
 
-      <nav aria-label="Asosiy navigatsiya">
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#home" class="active" data-uz="Bosh sahifa" data-en="Home">Bosh sahifa</a></li>
-          <li><a href="#about" data-uz="Klub haqida" data-en="About">Klub haqida</a></li>
-          <li><a href="#programs" data-uz="Yo'nalishlar" data-en="Programs">Yo'nalishlar</a></li>
-          <li><a href="#ministries" data-uz="Vazirliklar" data-en="Ministries">Vazirliklar</a></li>
-          <li><a href="#team" data-uz="Jamoa" data-en="Team">Jamoa</a></li>
-          <li><a href="#partners" data-uz="Hamkorlar" data-en="Partners">Hamkorlar</a></li>
-        </ul>
+      <nav class="nav" id="mainNav">
+        <a href="#home" class="nav__link" data-i18n="navHome">Bosh sahifa</a>
+        <a href="#about" class="nav__link" data-i18n="navAbout">Missiya</a>
+        <a href="#programs" class="nav__link" data-i18n="navPrograms">Yo'nalishlar</a>
+        <a href="#ministries" class="nav__link" data-i18n="navMinistries">5 Vazirlik</a>
+        <a href="#team" class="nav__link" data-i18n="navTeam">Jamoa</a>
+        <a href="#partners" class="nav__link" data-i18n="navPartners">Hamkorlar</a>
+        <a href="#volunteer" class="nav__link" data-i18n="navVolunteer">Volontyorlik</a>
       </nav>
 
-      <div class="nav-actions">
-        <div class="lang-switch" role="group" aria-label="Tilni tanlash">
+      <div class="header__actions">
+        <div class="lang-switch">
           <button type="button" class="lang-btn active" data-lang="uz">UZ</button>
           <button type="button" class="lang-btn" data-lang="en">EN</button>
         </div>
-        <a href="#volunteer" class="btn btn--primary btn--sm" data-uz="Volontyor bo'lish" data-en="Volunteer">
-          Volontyor bo'lish
-        </a>
-        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Menyuni ochish">
-          ☰
-        </button>
+        <button type="button" class="menu-toggle" id="menuToggle">☰</button>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="hero" id="home">
+    <section id="home" class="hero">
       <div class="container hero__grid">
-        <div class="reveal">
-          <span class="eyebrow">
-            <span class="eyebrow__star">★</span>
-            <span data-uz="«Bir oila» tamoyili • Rasmiy talabalar klubi" data-en="«One Family» Principle • Official Student Club">
-              «Bir oila» tamoyili • Rasmiy talabalar klubi
-            </span>
-          </span>
-          <h1 class="hero__title"
-              data-uz="Talabalar tashabbusi, ochiq boshqaruv va universitetlararo diplomatiya maydoni"
-              data-en="Student Initiative, Open Governance, and Inter-University Diplomacy">
-            Talabalar tashabbusi, <span>ochiq boshqaruv</span> va universitetlararo diplomatiya maydoni
-          </h1>
-          <p class="hero__desc"
-             data-uz="«Diplomatic Liberty» — Jahon iqtisodiyoti va diplomatiya universiteti talabalari tomonidan ixtiyoriy asosda tuzilgan, talabalarning salohiyatini ro'yobga chiqaruvchi va ochiq hamkorlik tarmog'ini yaratuvchi o'zini o'zi boshqaruvchi klub."
-             data-en="«Diplomatic Liberty» is a self-governing student club at UWED dedicated to unlocking campus potential, fostering transparent leadership, and building inter-university cooperation.">
-            «Diplomatic Liberty» — Jahon iqtisodiyoti va diplomatiya universiteti talabalari tomonidan ixtiyoriy asosda tuzilgan, talabalarning salohiyatini ro'yobga chiqaruvchi va ochiq hamkorlik tarmog'ini yaratuvchi o'zini o'zi boshqaruvchi klub.
-          </p>
-
-          <div class="hero__cta">
-            <a href="#volunteer" class="btn btn--primary" data-uz="Volontyorlikka ariza topshirish →" data-en="Apply as a Volunteer →">
-              Volontyorlikka ariza topshirish →
-            </a>
-            <a href="#team" class="btn btn--outline" data-uz="Jamoa va tuzilma" data-en="Team & Structure">
-              Jamoa va tuzilma
-            </a>
+        <div class="hero__content">
+          <div class="hero__pill" data-i18n="heroPill">Rasmiy Talabalar Klubi · Toshkent, 2026</div>
+          <h1 class="hero__title" data-i18n="heroTitle">Diplomatiya, <span>Bir Oila</span> va Talabalar Tashabbusi</h1>
+          <p class="hero__subtitle" data-i18n="heroSubtitle">Talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan hamkorlik tarmog'ini yaratish platformasi.</p>
+          <div class="hero__actions">
+            <a href="#volunteer" class="btn btn--primary" data-i18n="heroBtnJoin">Volontyor bo'lish</a>
+            <a href="#ministries" class="btn btn--outline" data-i18n="heroBtnExplore">Vazirliklar bilan tanishish</a>
           </div>
-
-          <div class="hero__metrics">
-            <div class="metric-item">
-              <div class="metric-item__value">5</div>
-              <div class="metric-item__label" data-uz="Asosiy vazirlik" data-en="Executive Ministries">Asosiy vazirlik</div>
+          <div class="hero__stats">
+            <div class="stat-card">
+              <span class="stat-card__num" data-i18n="stat1Num">5</span>
+              <span class="stat-card__label" data-i18n="stat1Label">Asosiy Vazirlik</span>
             </div>
-            <div class="metric-item">
-              <div class="metric-item__value">4</div>
-              <div class="metric-item__label" data-uz="Asosiy qadriyat" data-en="Core Values">Asosiy qadriyat</div>
+            <div class="stat-card">
+              <span class="stat-card__num" data-i18n="stat2Num">9</span>
+              <span class="stat-card__label" data-i18n="stat2Label">Faoliyat Yo'nalishi</span>
             </div>
-            <div class="metric-item">
-              <div class="metric-item__value">9+</div>
-              <div class="metric-item__label" data-uz="Faol yo'nalish" data-en="Active Tracks">Faol yo'nalish</div>
+            <div class="stat-card">
+              <span class="stat-card__num" data-i18n="stat3Num">4</span>
+              <span class="stat-card__label" data-i18n="stat3Label">Asosiy Tamoyil</span>
             </div>
-            <div class="metric-item">
-              <div class="metric-item__value">100%</div>
-              <div class="metric-item__label" data-uz="Ixtiyoriy faoliyat" data-en="Voluntary Spirit">Ixtiyoriy faoliyat</div>
+            <div class="stat-card">
+              <span class="stat-card__num" data-i18n="stat4Num">100%</span>
+              <span class="stat-card__label" data-i18n="stat4Label">Ochiq Boshqaruv</span>
             </div>
           </div>
         </div>
 
-        <aside class="hero-card reveal">
-          <div class="hero-card__ring">
-            <div class="hero-card__emblem-wrap">
-              <img src="assets/logos/diplomatic-liberty.jpg" alt="Diplomatic Liberty Gerbi" class="hero-card__emblem" />
-            </div>
+        <div class="emblem-card">
+          <div class="emblem-card__ring">
+            <img class="emblem-card__img" src="assets/logos/diplomatic-liberty.jpg" alt="Diplomatic Liberty Gerbi" onerror="window.__dlFallbackLogo(this)">
           </div>
-          <span class="hero-card__badge">UWED • TASHKENT</span>
-          <h2 class="hero-card__caption">DIPLOMATIC LIBERTY</h2>
-          <p class="hero-card__sub"
-             data-uz="Globus, lavr novdalari va ochiq kitob — bilim, tinchlik va talabalar birdamligi ramzi."
-             data-en="Globe, laurel branches, and open book — symbols of knowledge, peace, and student unity.">
-            Globus, lavr novdalari va ochiq kitob — bilim, tinchlik va talabalar birdamligi ramzi.
-          </p>
-          <div class="hero-card__links">
-            <a href="#ministries" class="quick-pill" data-uz="5 Vazirlik →" data-en="5 Ministries →">5 Vazirlik →</a>
-            <a href="#partners" class="quick-pill" data-uz="Hamkorlar →" data-en="Partners →">Hamkorlar →</a>
-          </div>
-        </aside>
+          <h2 class="emblem-card__title" data-i18n="emblemTitle">«Diplomatic Liberty»</h2>
+          <p class="emblem-card__meta" data-i18n="emblemMeta">Globus · Lavr novdalari · Ochiq kitob</p>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="about">
+    <section id="about" class="section">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-header__tag" data-uz="Missiya va Qadriyatlar" data-en="Mission & Core Values">
-            Missiya va Qadriyatlar
-          </span>
-          <h2 class="section-header__title"
-              data-uz="Klubning Missiyasi va 4 Asosiy Tamoyili"
-              data-en="Club Mission & 4 Foundational Principles">
-            Klubning Missiyasi va 4 Asosiy Tamoyili
-          </h2>
-          <p class="section-header__desc"
-             data-uz="Biz talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan keng hamkorlik tarmog'ini yaratish uchun birlashganmiz."
-             data-en="We unite to make extracurricular life meaningful, activate underutilized university opportunities, and build an inter-university network grounded in mutual respect.">
-            Biz talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan keng hamkorlik tarmog'ini yaratish uchun birlashganmiz.
-          </p>
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="aboutEyebrow">Missiya va Qadriyatlar</span>
+          <h2 class="section-title" data-i18n="aboutTitle">Klubning Missiyasi va 4 Asosiy Tamoyili</h2>
+          <p class="section-desc" data-i18n="aboutDesc">Biz talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan keng hamkorlik tarmog'ini yaratish uchun birlashganmiz.</p>
         </div>
-
-        <div class="principles-grid reveal">
-          <article class="principle-card">
-            <span class="principle-card__num">01</span>
-            <h3 class="principle-card__title" data-uz="Bir oila" data-en="One Family">Bir oila</h3>
-            <p class="principle-card__text"
-               data-uz="A'zolar o'rtasida fakultet, kurs, guruh yoki boshqa belgi bo'yicha ajratish va o'zaro raqobat bo'lmaydi; barcha a'zolar teng huquqli."
-               data-en="No division or rivalry by faculty, year, or group; every member stands on equal footing.">
-              A'zolar o'rtasida fakultet, kurs, guruh yoki boshqa belgi bo'yicha ajratish va o'zaro raqobat bo'lmaydi; barcha a'zolar teng huquqli.
-            </p>
-          </article>
-
-          <article class="principle-card">
-            <span class="principle-card__num">02</span>
-            <h3 class="principle-card__title" data-uz="Ochiqlik" data-en="Transparency">Ochiqlik</h3>
-            <p class="principle-card__text"
-               data-uz="Kengash qarorlari, loyiha natijalari va hisobotlar a'zolarga ochiq e'lon qilinadi (shaxsiy ma'lumotlar qat'iy himoyalangan holda)."
-               data-en="Council decisions, project outcomes, and reports are openly shared with members while protecting personal data.">
-              Kengash qarorlari, loyiha natijalari va hisobotlar a'zolarga ochiq e'lon qilinadi (shaxsiy ma'lumotlar qat'iy himoyalangan holda).
-            </p>
-          </article>
-
-          <article class="principle-card">
-            <span class="principle-card__num">03</span>
-            <h3 class="principle-card__title" data-uz="Ixtiyoriylik va halollik" data-en="Voluntarism & Integrity">
-              Ixtiyoriylik va halollik
-            </h3>
-            <p class="principle-card__text"
-               data-uz="Klubdagi faoliyat ixtiyoriy va haq to'lanmaydi; hech kim o'z mavqeidan shaxsiy manfaat yo'lida foydalanmaydi."
-               data-en="Participation is purely voluntary and unpaid; no member uses their position for personal gain.">
-              Klubdagi faoliyat ixtiyoriy va haq to'lanmaydi; hech kim o'z mavqeidan shaxsiy manfaat yo'lida foydalanmaydi.
-            </p>
-          </article>
-
-          <article class="principle-card">
-            <span class="principle-card__num">04</span>
-            <h3 class="principle-card__title" data-uz="Tenglik va hurmat" data-en="Equality & Respect">
-              Tenglik va hurmat
-            </h3>
-            <p class="principle-card__text"
-               data-uz="Universitetlararo aloqalarda barcha hamkorlar teng hisoblanadi; Klub o'zaro hurmat va do'stona sheriklik asosida hamkorlik qiladi."
-               data-en="All partner organizations are treated as equals; the Club collaborates on mutual respect and friendly partnership.">
-              Universitetlararo aloqalarda barcha hamkorlar teng hisoblanadi; Klub o'zaro hurmat va do'stona sheriklik asosida hamkorlik qiladi.
-            </p>
-          </article>
-        </div>
+        <div class="grid-4" id="principlesGrid"></div>
       </div>
     </section>
 
-    <section class="section section--alt" id="programs">
+    <section id="programs" class="section section--alt">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-header__tag" data-uz="Faoliyat Yo'nalishlari" data-en="Programs & Tracks">
-            Faoliyat Yo'nalishlari
-          </span>
-          <h2 class="section-header__title"
-              data-uz="Klubning Asosiy Faoliyat Yo'nalishlari"
-              data-en="Core Programs & Activity Tracks">
-            Klubning Asosiy Faoliyat Yo'nalishlari
-          </h2>
-          <p class="section-header__desc"
-             data-uz="Diplomatik amaliyotdan tortib kampus tashabbuslari va sport turnirlarigacha bo'lgan barcha yo'nalishlarni ko'rib chiqing."
-             data-en="Explore all tracks ranging from diplomatic protocol and debates to campus initiatives and sports tournaments.">
-            Diplomatik amaliyotdan tortib kampus tashabbuslari va sport turnirlarigacha bo'lgan barcha yo'nalishlarni ko'rib chiqing.
-          </p>
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="progEyebrow">Faoliyat Yo'nalishlari</span>
+          <h2 class="section-title" data-i18n="progTitle">Klubning Asosiy Faoliyat Yo'nalishlari</h2>
+          <p class="section-desc" data-i18n="progDesc">Diplomatik amaliyotdan tortib kampus tashabbuslari va sport turnirlarigacha bo'lgan barcha yo'nalishlarni ko'rib chiqing.</p>
         </div>
-
-        <div class="filter-bar reveal" role="tablist">
-          <button type="button" class="filter-btn active" data-filter="all" data-uz="Barchasi" data-en="All">Barchasi</button>
-          <button type="button" class="filter-btn" data-filter="diplomacy" data-uz="Diplomatiya va Protokol" data-en="Diplomacy & Protocol">
-            Diplomatiya va Protokol
-          </button>
-          <button type="button" class="filter-btn" data-filter="education" data-uz="Tillar va IT" data-en="Languages & IT">
-            Tillar va IT
-          </button>
-          <button type="button" class="filter-btn" data-filter="campus" data-uz="Kampus va Volontyorlik" data-en="Campus & Volunteering">
-            Kampus va Volontyorlik
-          </button>
-          <button type="button" class="filter-btn" data-filter="culture" data-uz="Kitobxonlik va Sport" data-en="Reading & Sports">
-            Kitobxonlik va Sport
-          </button>
+        <div class="filter-bar">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">Barchasi</button>
+          <button type="button" class="filter-btn" data-filter="diplomacy" data-i18n="filterDiplomacy">Diplomatiya va Protokol</button>
+          <button type="button" class="filter-btn" data-filter="skills" data-i18n="filterSkills">Tillar va IT</button>
+          <button type="button" class="filter-btn" data-filter="campus" data-i18n="filterCampus">Kampus va Volontyorlik</button>
+          <button type="button" class="filter-btn" data-filter="culture" data-i18n="filterCulture">Kitobxonlik va Sport</button>
         </div>
-
-        <div class="activities-grid reveal" id="activitiesGrid"></div>
+        <div class="grid-3" id="programsGrid"></div>
       </div>
     </section>
 
-    <section class="section" id="ministries">
+    <section id="ministries" class="section">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-header__tag" data-uz="Ijroiya Tuzilma • 5 Vazirlik" data-en="Executive Structure • 5 Ministries">
-            Ijroiya Tuzilma • 5 Vazirlik
-          </span>
-          <h2 class="section-header__title"
-              data-uz="Vazirlar Kengashi va Yo'nalishlar"
-              data-en="Council of Ministers & Portfolios">
-            Vazirlar Kengashi va Yo'nalishlar
-          </h2>
-          <p class="section-header__desc"
-             data-uz="O'zingizga mos vazirlikni tanlang va bevosita shu yo'nalish bo'yicha ko'ngillilar jamoasiga qo'shiling."
-             data-en="Choose the ministry aligned with your strengths and apply directly to join its volunteer team.">
-            O'zingizga mos vazirlikni tanlang va bevosita shu yo'nalish bo'yicha ko'ngillilar jamoasiga qo'shiling.
-          </p>
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="minEyebrow">Ijroiya Tuzilma · 5 Vazirlik</span>
+          <h2 class="section-title" data-i18n="minTitle">Vazirlar Kengashi va 5 Asosiy Vazirlik</h2>
+          <p class="section-desc" data-i18n="minDesc">Har bir vazirlik o'z yo'nalishi bo'yicha yillik reja tuzadi, ko'ngillilar jamoasini shakllantiradi va Kengash oldida hisobdor bo'ladi.</p>
         </div>
-
-        <div class="ministries-grid reveal" id="ministriesGrid"></div>
+        <div class="grid-3" id="ministriesGrid"></div>
       </div>
     </section>
 
-    <section class="section section--alt" id="team">
+    <section id="team" class="section section--alt">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-header__tag" data-uz="Jamoa va Tuzilma" data-en="Team & Governance">
-            Jamoa va Tuzilma
-          </span>
-          <h2 class="section-header__title"
-              data-uz="Klub Jamoasi va Boshqaruv Tuzilmasi"
-              data-en="Club Team & Governance Structure">
-            Klub Jamoasi va Boshqaruv Tuzilmasi
-          </h2>
-          <p class="section-header__desc"
-             data-uz="Klubni Prezident va 5 ta vazirdan iborat Vazirlar Kengashi kollegial tarzda boshqaradi; har bir vazirlik huzurida ko'ngilli jamoalar faoliyat yuritadi."
-             data-en="The Club is collegially governed by the President and the 5-member Council of Ministers, supported by dedicated volunteer working groups.">
-            Klubni Prezident va 5 ta vazirdan iborat Vazirlar Kengashi kollegial tarzda boshqaradi; har bir vazirlik huzurida ko'ngilli jamoalar faoliyat yuritadi.
-          </p>
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="teamEyebrow">Boshqaruv va Jamoa</span>
+          <h2 class="section-title" data-i18n="teamTitle">Tashkiliy Tuzilma va Jamoa</h2>
+          <p class="section-desc" data-i18n="teamDesc">Nizom ilovasiga muvofiq Klubni Prezident va beshta vazirdan iborat Vazirlar Kengashi boshqaradi.</p>
         </div>
 
-        <div class="governance-box reveal">
-          <div class="governance-tabs" id="govTabs"></div>
-          <div class="gov-detail" id="govDetail"></div>
+        <div class="hierarchy-box">
+          <div class="hierarchy-tabs" id="hierarchyTabs"></div>
+          <div class="hierarchy-detail" id="hierarchyDetail"></div>
         </div>
 
-        <div class="team-grid reveal" id="teamGrid"></div>
+        <div class="grid-3" id="teamGrid"></div>
       </div>
     </section>
 
-    <section class="section" id="partners">
+    <section id="partners" class="section">
       <div class="container">
-        <div class="partners-toolbar reveal">
-          <div class="section-header section-header--left" style="margin-bottom: 0;">
-            <span class="section-header__tag" data-uz="Strategik Hamkorlik" data-en="Strategic Partnerships">
-              Strategik Hamkorlik
-            </span>
-            <h2 class="section-header__title"
-                data-uz="Hamkorlarimiz va Institutsional Tayanch"
-                data-en="Our Partners & Institutional Support">
-              Hamkorlarimiz va Institutsional Tayanch
-            </h2>
+        <div class="partners-top">
+          <div class="section-header" style="margin-bottom:0;">
+            <span class="section-eyebrow" data-i18n="partEyebrow">Hamkorlarimiz</span>
+            <h2 class="section-title" data-i18n="partTitle">Talabalar Tashkilotlari bilan Hamkorlik</h2>
+            <p class="section-desc" data-i18n="partDesc">Hamkorlik tenglik, o'zaro hurmat va manfaat asosida quriladi; Klub hamkor tashkilotlar mustaqilligini hurmat qiladi.</p>
           </div>
-
-          <button type="button" class="btn btn--outline btn--sm" id="openLogoModalBtn"
-                  data-uz="+ Yangi logo qo'shish" data-en="+ Add New Logo">
-            + Yangi logo qo'shish
-          </button>
+          <button type="button" class="btn btn--outline" id="openPartnerModal" data-i18n="partAddBtn">+ Yangi hamkor yoki klub logosini qo'shish</button>
         </div>
-
-        <div class="partners-grid reveal" id="partnersGrid"></div>
+        <div class="grid-2" id="partnersGrid"></div>
       </div>
     </section>
 
-    <section class="section section--alt" id="volunteer">
-      <div class="container volunteer-wrap">
-        <div class="volunteer-info reveal">
-          <span class="volunteer-info__tag" data-uz="Ko'ngillilar Jamoasi • Google Forms" data-en="Volunteer Corps • Google Forms">
-            Ko'ngillilar Jamoasi • Google Forms
-          </span>
-          <h2 class="volunteer-info__title"
-              data-uz="Volontyorlikka Onlayn Ariza Topshirish"
-              data-en="Online Volunteering Application">
-            Volontyorlikka Onlayn Ariza Topshirish
-          </h2>
-          <p class="volunteer-info__desc"
-             data-uz="«Diplomatic Liberty» jamoasi safida yirik forumlar, diplomatik uchrashuvlar, madaniy kechalar va kampus tashabbuslarini tashkil etishda ishtirok eting. Yuborilgan arizalar Google Form bazasiga kelib tushadi."
-             data-en="Join the Diplomatic Liberty volunteer team to organize forums, diplomatic receptions, cultural evenings, and campus initiatives. All submissions sync directly to Google Forms.">
-            «Diplomatic Liberty» jamoasi safida yirik forumlar, diplomatik uchrashuvlar, madaniy kechalar va kampus tashabbuslarini tashkil etishda ishtirok eting. Yuborilgan arizalar Google Form bazasiga kelib tushadi.
-          </p>
-
-          <ul class="volunteer-perks">
-            <li>
-              <span class="volunteer-perks__check">✓</span>
-              <span data-uz="5 ta vazirlikdan birining amaliy ishchi guruhida tajriba orttirish"
-                    data-en="Gain hands-on experience inside one of 5 operational ministries">
-                5 ta vazirlikdan birining amaliy ishchi guruhida tajriba orttirish
-              </span>
-            </li>
-            <li>
-              <span class="volunteer-perks__check">✓</span>
-              <span data-uz="Universitetlararo tadbirlar va delegatsiyalar protokolida qatnashish"
-                    data-en="Participate in inter-university events and delegation protocol">
-                Universitetlararo tadbirlar va delegatsiyalar protokolida qatnashish
-              </span>
-            </li>
-            <li>
-              <span class="volunteer-perks__check">✓</span>
-              <span data-uz="«Bir oila» muhitida jamoaviy boshqaruv va yetakchilik ko'nikmalari"
-                    data-en="Build teamwork and leadership skills in a supportive «One Family» environment">
-                «Bir oila» muhitida jamoaviy boshqaruv va yetakchilik ko'nikmalari
-              </span>
-            </li>
-          </ul>
-
-          <div class="gform-status-card">
-            <div class="gform-status-row">
-              <span class="gform-badge" id="gformStatusBadge">
-                <span class="gform-badge__dot"></span>
-                <span id="gformStatusText">Google Form havolasi ulanmagan</span>
-              </span>
-              <button type="button" class="btn btn--ghost-light btn--sm" id="openGformModalBtn"
-                      data-uz="Google Form sozlash" data-en="Connect Google Form">
-                Google Form sozlash
-              </button>
-            </div>
-            <div style="margin-top: 0.75rem;">
-              <a href="#" target="_blank" rel="noopener noreferrer" id="openDirectGformLink"
-                 class="btn btn--outline btn--sm" style="display: none; width: 100%;"
-                 data-uz="Google Formada ochish ↗" data-en="Open in Google Forms ↗">
-                Google Formada ochish ↗
-              </a>
-            </div>
-          </div>
+    <section id="volunteer" class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="volEyebrow">Onlayn Ro'yxatdan O'tish</span>
+          <h2 class="section-title" data-i18n="volTitle">Elektron Volontyorlik Anketasi</h2>
+          <p class="section-desc" data-i18n="volDesc">Klub vazirliklarida ko'ngilli sifatida ishtirok etish uchun quyidagi anketani to'ldiring.</p>
         </div>
 
-        <div class="volunteer-form-card reveal">
-          <div class="form-card-header">
-            <h3 class="form-card-header__title" data-uz="Elektron Volontyorlik Anketasi" data-en="Volunteer Registration Form">
-              Elektron Volontyorlik Anketasi
-            </h3>
-            <span style="font-size: 0.78rem; font-weight: 600; color: var(--color-text-light);">Google Forms Sync</span>
-          </div>
-
-          <form id="volunteerForm">
-            <div class="form-grid">
-              <div class="form-group form-group--full">
-                <label for="volName" class="form-label" data-uz="To'liq ism-familiyangiz (F.I.Sh.) *" data-en="Full Name *">
-                  To'liq ism-familiyangiz (F.I.Sh.) *
-                </label>
-                <input type="text" id="volName" class="form-control" required placeholder="Masalan: Karimov Sardorbek" />
-              </div>
-
+        <div class="volunteer-grid">
+          <form class="form-card" id="volunteerForm">
+            <div class="form-row">
               <div class="form-group">
-                <label for="volFaculty" class="form-label" data-uz="Fakultet / OTM *" data-en="Faculty / University *">
-                  Fakultet / OTM *
-                </label>
-                <select id="volFaculty" class="form-control" required>
+                <label class="form-label" for="volName" data-i18n="lblName">To'liq ism-familiyangiz (F.I.Sh.) *</label>
+                <input class="form-control" id="volName" type="text" required placeholder="Masalan: Karimov Sardor">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="volFaculty" data-i18n="lblFaculty">Fakultet / OTM *</label>
+                <select class="form-control" id="volFaculty" required>
                   <option value="Xalqaro iqtisodiyot va menejment (JIDU)">Xalqaro iqtisodiyot va menejment (JIDU)</option>
                   <option value="Xalqaro munosabatlar (JIDU)">Xalqaro munosabatlar (JIDU)</option>
                   <option value="Xalqaro huquq (JIDU)">Xalqaro huquq (JIDU)</option>
-                  <option value="Boshqa OTM talabasi">Boshqa OTM talabasi (Hamkor)</option>
+                  <option value="Boshqa OTM (Hamkor volontyor)">Boshqa OTM (Hamkor volontyor)</option>
                 </select>
               </div>
+            </div>
 
+            <div class="form-row">
               <div class="form-group">
-                <label for="volCourse" class="form-label" data-uz="Bosqich (Kurs) *" data-en="Year of Study *">
-                  Bosqich (Kurs) *
-                </label>
-                <select id="volCourse" class="form-control" required>
+                <label class="form-label" for="volCourse" data-i18n="lblCourse">Bosqich (Kurs) *</label>
+                <select class="form-control" id="volCourse" required>
                   <option value="1-kurs">1-kurs</option>
                   <option value="2-kurs">2-kurs</option>
                   <option value="3-kurs">3-kurs</option>
@@ -420,186 +201,97 @@
                   <option value="Magistratura">Magistratura</option>
                 </select>
               </div>
-
               <div class="form-group">
-                <label for="volContact" class="form-label" data-uz="Telefon yoki Telegram (@username) *" data-en="Phone or Telegram (@username) *">
-                  Telefon yoki Telegram (@username) *
-                </label>
-                <input type="text" id="volContact" class="form-control" required placeholder="+998 90 123 45 67 / @username" />
+                <label class="form-label" for="volContact" data-i18n="lblContact">Telefon yoki Telegram (@username) *</label>
+                <input class="form-control" id="volContact" type="text" required placeholder="+998 90 123 45 67 / @username">
               </div>
+            </div>
 
+            <div class="form-row">
               <div class="form-group">
-                <label for="volMinistry" class="form-label" data-uz="Qaysi vazirlikka qo'shilmoqchisiz? *" data-en="Preferred Ministry *">
-                  Qaysi vazirlikka qo'shilmoqchisiz? *
-                </label>
-                <select id="volMinistry" class="form-control" required>
-                  <option value="sport">Sport va tadbirlar vazirligi</option>
-                  <option value="culture">Madaniyat va yoshlar ishlari vazirligi</option>
-                  <option value="media">Media va raqamli ishlar vazirligi</option>
-                  <option value="foreign">Tashqi ishlar vazirligi</option>
-                  <option value="finance">Moliya va rivojlanish vazirligi</option>
+                <label class="form-label" for="volMinistry" data-i18n="lblMinistry">Qaysi vazirlikka qo'shilmoqchisiz? *</label>
+                <select class="form-control" id="volMinistry" required>
+                  <option value="Sport va tadbirlar vazirligi">Sport va tadbirlar vazirligi</option>
+                  <option value="Madaniyat va yoshlar ishlari vazirligi">Madaniyat va yoshlar ishlari vazirligi</option>
+                  <option value="Media va raqamli ishlar vazirligi">Media va raqamli ishlar vazirligi</option>
+                  <option value="Tashqi ishlar vazirligi">Tashqi ishlar vazirligi</option>
+                  <option value="Moliya va rivojlanish vazirligi">Moliya va rivojlanish vazirligi</option>
                 </select>
               </div>
-
-              <div class="form-group form-group--full">
-                <label for="volSkills" class="form-label" data-uz="Chet tillari va ko'nikmalaringiz" data-en="Languages & Key Skills">
-                  Chet tillari va ko'nikmalaringiz
-                </label>
-                <input type="text" id="volSkills" class="form-control" placeholder="Masalan: Ingliz tili (B2/C1), SMM, dizayn, tadbir tashkilotchiligi..." />
-              </div>
-
-              <div class="form-group form-group--full">
-                <label for="volMotivation" class="form-label" data-uz="Nima uchun volontyor bo'lishni xohlaysiz? *" data-en="Why do you want to volunteer? *">
-                  Nima uchun volontyor bo'lishni xohlaysiz? *
-                </label>
-                <textarea id="volMotivation" rows="3" class="form-control" required placeholder="Qisqacha maqsad va tashabbuslaringizni yozing..."></textarea>
-              </div>
-
-              <div class="form-group form-group--full">
-                <button type="submit" id="volSubmitBtn" class="btn btn--primary" style="width: 100%;"
-                        data-uz="Volontyorlik arizasini Google Formaga yuborish" data-en="Submit Volunteer Application to Google Forms">
-                  Volontyorlik arizasini Google Formaga yuborish
-                </button>
+              <div class="form-group">
+                <label class="form-label" for="volSkills" data-i18n="lblSkills">Chet tillari va ko'nikmalaringiz</label>
+                <input class="form-control" id="volSkills" type="text" placeholder="Masalan: Ingliz tili (B2/C1), SMM, Dizayn">
               </div>
             </div>
 
-            <div class="form-success" id="volunteerSuccess" role="status">
-              <strong>✓ Ariza muvaffaqiyatli yuborildi!</strong>
-              <p id="volunteerSummary" style="margin-top: 0.35rem; font-size: 0.9rem;"></p>
+            <div class="form-group">
+              <label class="form-label" for="volMotivation" data-i18n="lblMotivation">Nima uchun volontyor bo'lishni xohlaysiz? *</label>
+              <textarea class="form-control" id="volMotivation" rows="3" required placeholder="Qisqacha maqsad va tashabbuslaringizni yozing..."></textarea>
             </div>
 
-            <div class="form-notice" id="volunteerNotice" role="alert">
-              <strong>Eslatma (Admin uchun):</strong> Arizalar Google Formaga to'g'ridan-to'g'ri tushishi uchun chap tarafdagi <strong>«Google Form sozlash»</strong> tugmasi orqali yoki <code>js/data.js</code> faylida Google Form havolasini kiriting.
-            </div>
+            <button type="submit" class="btn btn--primary" data-i18n="btnSubmit">Volontyorlik arizasini yuborish</button>
+            <div class="alert-success" id="volunteerSuccess" data-i18n="successMsg">✓ Arizangiz muvaffaqiyatli qabul qilindi! Tez orada mas'ul vazirlik siz bilan bog'lanadi.</div>
           </form>
+
+          <aside class="side-panel">
+            <span class="badge-tag">Google Forms Sync</span>
+            <h3 class="card-title">Google Formani Saytga Ulash</h3>
+            <p class="card-text" style="margin-bottom:14px;">Arizalar to'g'ridan-to'g'ri Google Formangizga ochilishi uchun formaning <strong>viewform</strong> havolasini kiriting:</p>
+            <div class="form-group">
+              <input class="form-control" id="googleFormUrlInput" type="url" placeholder="https://docs.google.com/forms/d/e/.../viewform">
+            </div>
+            <button type="button" class="btn btn--outline btn--sm" id="saveGoogleFormBtn">Havolani saqlash</button>
+            <p id="googleFormStatus" style="margin-top:10px; font-size:0.84rem; color:#065F46;"></p>
+          </aside>
         </div>
       </div>
     </section>
   </main>
 
-  <div class="modal-backdrop" id="gformModal" role="dialog" aria-modal="true" aria-labelledby="gformModalTitle">
-    <div class="modal-box">
-      <button type="button" class="modal-close" id="closeGformModalBtn" aria-label="Yopish">×</button>
-      <h3 id="gformModalTitle" style="font-family: var(--font-serif); color: var(--color-navy); margin-bottom: 0.5rem;">
-        Google Formani Saytga Ulash (1 daqiqalik sozlash)
-      </h3>
-      <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: 0.85rem;">
-        1. Google Forms da 7 ta savoldan iborat forma yarating (<em>F.I.Sh., Fakultet, Bosqich, Kontakt, Vazirlik, Ko'nikmalar, Motivatsiya</em>).<br/>
-        2. Formaning o'ng yuqori qismidagi <strong>⋮ → Get pre-filled link</strong> tugmasini bosing, barcha maydonlarga namuna matn yozib <strong>Get link</strong> ni bosing va havolani shu yerga joylashtiring:
-      </p>
-
-      <div class="form-group" style="margin-bottom: 0.85rem;">
-        <label class="form-label" for="gformPrefillUrl">Google Form Pre-filled Link yoki Viewform havolasi *</label>
-        <input type="url" id="gformPrefillUrl" class="form-control"
-               placeholder="https://docs.google.com/forms/d/e/1FAIpQL.../viewform?usp=pp_url&entry.123=..." />
+  <div class="modal" id="partnerModal">
+    <div class="modal__dialog">
+      <div class="modal__head">
+        <h3 class="card-title" style="margin:0;">Yangi Hamkor yoki Klub Logosini Qo'shish</h3>
+        <button type="button" class="modal__close" id="closePartnerModal">✕</button>
       </div>
-
-      <button type="button" class="btn btn--primary btn--sm" id="saveGformConfigBtn" style="width: 100%;">
-        Google Formani ulash va faollashtirish
-      </button>
-
-      <div style="margin-top: 1rem;">
-        <span style="font-size: 0.78rem; font-weight: 600; color: var(--color-navy);">
-          Barcha foydalanuvchilar uchun doimiy saqlash (js/data.js ichiga qo'ying):
-        </span>
-        <pre class="code-snippet" id="gformCodeSnippet"></pre>
-      </div>
-    </div>
-  </div>
-
-  <div class="modal-backdrop" id="logoModal" role="dialog" aria-modal="true" aria-labelledby="logoModalTitle">
-    <div class="modal-box">
-      <button type="button" class="modal-close" id="closeLogoModalBtn" aria-label="Yopish">×</button>
-      <h3 id="logoModalTitle" style="font-family: var(--font-serif); color: var(--color-navy); margin-bottom: 0.5rem;">
-        Yangi Hamkor yoki Klub Logosini Qo'shish
-      </h3>
-      <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: 1rem;">
-        Logotipni hoziroq saytda ko'rib ko'rishingiz va doimiy saqlash uchun tayyor kodni <strong>js/data.js</strong> fayliga nusxalab qo'yishingiz mumkin.
-      </p>
-
-      <div class="form-group" style="margin-bottom: 0.75rem;">
-        <label class="form-label" for="newLogoFile">1. Logo rasmini tanlang (.png, .jpg, .svg)</label>
-        <input type="file" id="newLogoFile" accept="image/*" class="form-control" />
-      </div>
-
-      <div class="form-grid" style="margin-bottom: 0.75rem;">
+      <form id="partnerForm">
         <div class="form-group">
-          <label class="form-label" for="newLogoName">2. Tashkilot / Klub nomi *</label>
-          <input type="text" id="newLogoName" class="form-control" placeholder="Masalan: UWED MUN Club" />
+          <label class="form-label">1. Logo rasmini tanlang (.png, .jpg, .svg)</label>
+          <input class="form-control" id="partnerLogoInput" type="file" accept="image/*">
         </div>
         <div class="form-group">
-          <label class="form-label" for="newLogoTag">3. Maqomi</label>
-          <input type="text" id="newLogoTag" class="form-control" value="Hamkor Klub" />
+          <label class="form-label">2. Tashkilot / Klub nomi *</label>
+          <input class="form-control" id="partnerNameInput" type="text" required placeholder="Masalan: UWED MUN Club">
         </div>
-      </div>
-
-      <div class="form-group" style="margin-bottom: 0.85rem;">
-        <label class="form-label" for="newLogoDesc">4. Qisqacha tavsif</label>
-        <input type="text" id="newLogoDesc" class="form-control" placeholder="Qo'shma loyihalar va hamkorlik haqida..." />
-      </div>
-
-      <button type="button" class="btn btn--primary btn--sm" id="savePreviewLogoBtn" style="width: 100%;">
-        Saytda ko'rsatish (Preview)
-      </button>
-
-      <div style="margin-top: 1rem;">
-        <span style="font-size: 0.78rem; font-weight: 600; color: var(--color-navy);">
-          VS Code da doimiy saqlash uchun (js/data.js → partners ro'yxatiga qo'shing):
-        </span>
-        <pre class="code-snippet" id="logoCodeSnippet"></pre>
-      </div>
+        <div class="form-group">
+          <label class="form-label">3. Hamkorlik yo'nalishi *</label>
+          <input class="form-control" id="partnerDescInput" type="text" required placeholder="Qo'shma loyihalar va forumlar bo'yicha hamkorlik.">
+        </div>
+        <button type="submit" class="btn btn--primary btn--sm" style="margin-bottom:14px;">Saytga qo'shish va kod olish</button>
+      </form>
+      <label class="form-label">Doimiy saqlash uchun tayyor kod (js/data.js):</label>
+      <textarea class="code-box" id="partnerCodeSnippet" readonly></textarea>
     </div>
   </div>
 
   <footer class="footer">
     <div class="container">
-      <div class="footer__grid">
-        <div>
-          <div class="footer__brand">
-            <img src="assets/logos/diplomatic-liberty.jpg" alt="Diplomatic Liberty" class="footer__logo" />
-            <div>
-              <div class="footer__title">DIPLOMATIC LIBERTY</div>
-              <div style="font-size: 0.8rem; color: rgba(255,255,255,0.7);">Jahon iqtisodiyoti va diplomatiya universiteti</div>
-            </div>
-          </div>
-          <p style="font-size: 0.9rem; max-width: 390px;"
-             data-uz="Talabalarning darsdan tashqari salohiyatini rivojlantiruvchi, ochiq boshqaruv va universitetlararo do'stlikka asoslangan talabalar klubi."
-             data-en="A self-governing student club at UWED built on open governance, transparency, and inter-university friendship.">
-            Talabalarning darsdan tashqari salohiyatini rivojlantiruvchi, ochiq boshqaruv va universitetlararo do'stlikka asoslangan talabalar klubi.
-          </p>
+      <div class="footer__inner">
+        <div class="brand">
+          <img class="brand__logo" src="assets/logos/diplomatic-liberty.jpg" alt="Diplomatic Liberty" onerror="window.__dlFallbackLogo(this)">
+          <span class="brand__text">
+            <span class="brand__title" style="color:#FFFFFF;">Diplomatic Liberty</span>
+            <span class="brand__sub" style="color:#C5A059;">Jahon iqtisodiyoti va diplomatiya universiteti</span>
+          </span>
         </div>
-
-        <div>
-          <h4 class="footer__heading" data-uz="Bo'limlar" data-en="Navigation">Bo'limlar</h4>
-          <ul class="footer__links">
-            <li><a href="#about" data-uz="Klub haqida va Tamoyillar" data-en="About & Principles">Klub haqida va Tamoyillar</a></li>
-            <li><a href="#ministries" data-uz="5 Asosiy Vazirlik" data-en="5 Executive Ministries">5 Asosiy Vazirlik</a></li>
-            <li><a href="#team" data-uz="Klub Jamoasi" data-en="Club Team">Klub Jamoasi</a></li>
-            <li><a href="#partners" data-uz="Hamkorlarimiz" data-en="Our Partners">Hamkorlarimiz</a></li>
-            <li><a href="#volunteer" data-uz="Volontyorlik arizasi" data-en="Volunteer Application">Volontyorlik arizasi</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 class="footer__heading" data-uz="Manzil va Aloqa" data-en="Location & Contact">Manzil va Aloqa</h4>
-          <ul class="footer__links">
-            <li data-uz="Toshkent sh., Mustaqillik shoh ko'chasi, 54 (JIDU)" data-en="54 Mustaqillik Ave, Tashkent (UWED)">
-              Toshkent sh., Mustaqillik shoh ko'chasi, 54 (JIDU)
-            </li>
-            <li>Media va raqamli ishlar vazirligi</li>
-            <li>UWED • Tashkent • 2026</li>
-          </ul>
-        </div>
+        <a href="#volunteer" class="btn btn--primary btn--sm">Volontyor bo'lish</a>
       </div>
-
-      <div class="footer__bottom">
-        <span>© 2026 «Diplomatic Liberty» talabalar klubi. Barcha huquqlar himoyalangan.</span>
-      </div>
+      <p class="footer__copy">© 2026 «Diplomatic Liberty» talabalar klubi. Barcha huquqlar himoyalangan.</p>
     </div>
   </footer>
 
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/animations.js"></script>
+  <script src="js/data.js?v=5"></script>
+  <script src="js/main.js?v=5"></script>
+  <script src="js/animations.js?v=5"></script>
 </body>
 </html>

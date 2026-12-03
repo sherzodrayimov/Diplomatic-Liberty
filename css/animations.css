@@ -1,25 +1,16 @@
-/* === DIPLOMATIC LIBERTY — BARQAROR ANIMATSIYALAR (V4) === */
-:root {
-  --dl-ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --dl-navy: #0B1F3A;
-  --dl-burgundy: #6E1D2F;
-  --dl-gold: #C5A059;
-}
-
-/* 1. Yuqoridagi o'qish chizig'i */
+/* === DIPLOMATIC LIBERTY — ANIMATSIYA USTASI TOPLAMI === */
 #dl-scroll-progress {
   position: fixed;
   top: 0;
   left: 0;
   width: 0%;
   height: 3px;
-  background: linear-gradient(90deg, var(--dl-navy) 0%, var(--dl-burgundy) 60%, var(--dl-gold) 100%);
+  background: linear-gradient(90deg, #0B1F3A 0%, #6E1D2F 60%, #C5A059 100%);
   z-index: 99999;
   pointer-events: none;
-  transition: width 0.1s linear;
+  transition: width 0.08s linear;
 }
 
-/* 2. Orqa fondagi mayin diplomatik setka (Safari va telefonda qotmaydi) */
 body {
   position: relative;
 }
@@ -31,17 +22,16 @@ body::before {
   pointer-events: none;
   z-index: -1;
   background-image:
-    radial-gradient(rgba(11, 31, 58, 0.05) 1px, transparent 1px),
-    radial-gradient(circle at 88% 10%, rgba(110, 29, 47, 0.045), transparent 40%),
-    radial-gradient(circle at 10% 80%, rgba(11, 31, 58, 0.045), transparent 45%);
+    radial-gradient(rgba(11, 31, 58, 0.045) 1px, transparent 1px),
+    radial-gradient(circle at 88% 10%, rgba(110, 29, 47, 0.04), transparent 40%),
+    radial-gradient(circle at 10% 80%, rgba(11, 31, 58, 0.04), transparent 45%);
   background-size: 28px 28px, 100% 100%, 100% 100%;
 }
 
-/* 3. Birinchi ekran (Hero / #home) ochilish animatsiyasi — hech qachon yashirin qolmaydi */
-@keyframes dlPageEnter {
+@keyframes dlHeroEnter {
   from {
     opacity: 0.01;
-    transform: translateY(14px);
+    transform: translateY(16px);
   }
   to {
     opacity: 1;
@@ -49,19 +39,20 @@ body::before {
   }
 }
 
-#home .container > *,
-.hero .container > *,
-section:first-of-type .container > * {
-  animation: dlPageEnter 0.65s var(--dl-ease) both;
+.hero__content > * {
+  animation: dlHeroEnter 0.65s var(--ease) both;
+}
+.hero__content > *:nth-child(2) { animation-delay: 0.07s; }
+.hero__content > *:nth-child(3) { animation-delay: 0.14s; }
+.hero__content > *:nth-child(4) { animation-delay: 0.21s; }
+.hero__content > *:nth-child(5) { animation-delay: 0.28s; }
+.emblem-card {
+  animation: dlHeroEnter 0.75s var(--ease) 0.15s both;
 }
 
-/* 4. Pastdagi bo'limlar uchun silliq ochilish (faqat JS tayyor bo'lganda va ekran ostidagi elementlar uchun) */
 html.dl-anim-ready .dl-reveal {
   opacity: 0;
   --dl-reveal-y: 18px;
-  transition:
-    opacity 0.55s var(--dl-ease),
-    transform 0.55s var(--dl-ease);
 }
 
 html.dl-anim-ready .dl-reveal.is-visible {
@@ -69,7 +60,6 @@ html.dl-anim-ready .dl-reveal.is-visible {
   --dl-reveal-y: 0px;
 }
 
-/* 5. Kartochkalar uchun birlashtirilgan transform (scroll + hover + 3D tilt to'qnashmaydi) */
 .dl-card-fx {
   --dl-reveal-y: 0px;
   --dl-hover-y: 0px;
@@ -78,10 +68,10 @@ html.dl-anim-ready .dl-reveal.is-visible {
   position: relative;
   transform: perspective(900px) translateY(calc(var(--dl-reveal-y) + var(--dl-hover-y))) rotateX(var(--dl-rx)) rotateY(var(--dl-ry));
   transition:
-    opacity 0.55s var(--dl-ease),
-    transform 0.24s var(--dl-ease),
+    opacity 0.55s var(--ease),
+    transform 0.26s var(--ease),
     box-shadow 0.28s ease,
-    border-color 0.28s ease !important;
+    border-color 0.28s ease;
 }
 
 .dl-card-fx::after {
@@ -102,71 +92,60 @@ html.dl-anim-ready .dl-reveal.is-visible {
 
 .dl-card-fx:hover {
   --dl-hover-y: -4px;
-  border-color: rgba(197, 160, 89, 0.6) !important;
-  box-shadow: 0 14px 30px -10px rgba(11, 31, 58, 0.14);
+  border-color: rgba(197, 160, 89, 0.65);
+  box-shadow: 0 16px 34px -10px rgba(11, 31, 58, 0.15);
 }
 
 .dl-card-fx:hover::after {
   opacity: 1;
 }
 
-/* 6. Yuqori menyu havolalari ostida silliq chiziq */
-header nav a:not(.btn):not([class*="logo"]):not([class*="brand"]) {
+.nav__link {
   position: relative;
 }
 
-header nav a:not(.btn):not([class*="logo"]):not([class*="brand"])::after {
+.nav__link::after {
   content: "";
   position: absolute;
   left: 0;
-  bottom: -4px;
+  bottom: 0;
   width: 100%;
   height: 2px;
-  background: linear-gradient(90deg, var(--dl-burgundy), var(--dl-gold));
+  background: linear-gradient(90deg, #6E1D2F, #C5A059);
   transform: scaleX(0);
   transform-origin: center;
-  transition: transform 0.25s var(--dl-ease);
+  transition: transform 0.26s var(--ease);
 }
 
-header nav a:not(.btn):not([class*="logo"]):not([class*="brand"]):hover::after,
-header nav a:not(.btn):not([class*="logo"]):not([class*="brand"]).dl-active::after {
+.nav__link:hover::after,
+.nav__link.dl-active::after {
   transform: scaleX(1);
 }
 
-/* 7. Tugmalarda nur o'tishi */
-.btn,
-button[type="submit"] {
+.btn {
   position: relative;
   overflow: hidden;
-  transition: transform 0.18s ease, box-shadow 0.25s ease, background-color 0.25s ease;
 }
 
-.btn::before,
-button[type="submit"]::before {
+.btn::before {
   content: "";
   position: absolute;
   top: 0;
   left: -120%;
   width: 60%;
   height: 100%;
-  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.26), transparent);
   transform: skewX(-22deg);
-  transition: left 0.5s ease;
+  transition: left 0.55s ease;
   pointer-events: none;
 }
 
-.btn:hover::before,
-button[type="submit"]:hover::before {
+.btn:hover::before {
   left: 145%;
 }
 
-.btn:active,
-button[type="submit"]:active {
-  transform: scale(0.98);
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .dl-reveal, .dl-card-fx, #home .container > *, .hero .container > *, section:first-of-type .container > * {
+  .dl-reveal, .dl-card-fx, .hero__content > *, .emblem-card {
     opacity: 1 !important;
     transform: none !important;
     animation: none !important;
