@@ -6,10 +6,10 @@
   <title>Diplomatic Liberty — JIDU Talabalar Klubi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css?v=10">
-  <link rel="stylesheet" href="css/style.css?v=10">
-  <link rel="stylesheet" href="css/animations.css?v=10">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css?v=11">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <link rel="stylesheet" href="css/animations.css?v=11">
 </head>
 <body>
   <div class="top-bar">
@@ -18,6 +18,7 @@
         <span class="top-bar__dot"></span>
         <span data-i18n="univRibbon">Jahon iqtisodiyoti va diplomatiya universiteti (JIDU / UWED) qoshidagi talabalar klubi</span>
       </div>
+      <span class="top-bar__tag" data-i18n="topBarTag">UWED · Tashkent</span>
     </div>
   </div>
 
@@ -33,10 +34,8 @@
 
       <nav class="nav" id="mainNav">
         <a href="#home" class="nav__link" data-i18n="navHome">Bosh sahifa</a>
-        <a href="#about" class="nav__link" data-i18n="navAbout">Missiya</a>
-        <a href="#programs" class="nav__link" data-i18n="navPrograms">Yo'nalishlar</a>
-        <a href="#ministries" class="nav__link" data-i18n="navMinistries">5 Vazirlik</a>
         <a href="#events" class="nav__link" data-i18n="navEvents">Tadbirlar</a>
+        <a href="#programs" class="nav__link" data-i18n="navPrograms">Yo'nalishlar</a>
         <a href="#team" class="nav__link" data-i18n="navTeam">Jamoamiz</a>
         <a href="#partners" class="nav__link" data-i18n="navPartners">Hamkorlar</a>
       </nav>
@@ -55,29 +54,28 @@
     <section id="home" class="hero">
       <div class="container hero__grid">
         <div class="hero__content">
-          <div class="hero__pill" data-i18n="heroPill">Rasmiy Talabalar Klubi</div>
-          <h1 class="hero__title" data-i18n="heroTitle">Diplomatiya, <span>Bir Oila</span> va Talabalar Tashabbusi</h1>
+          <a href="#events" class="hero__pill">
+            <span class="hero__pill-dot"></span>
+            <span data-i18n="heroPill">Yaqinlashayotgan tadbir: Talant Show · JIDU, A-faollar zali</span>
+          </a>
+          <h1 class="hero__title" data-i18n="heroTitle">Diplomatiya, <span>Hamjihatlik</span> va Talabalar Tashabbusi</h1>
           <p class="hero__subtitle" data-i18n="heroSubtitle">Talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan hamkorlik tarmog'ini yaratish platformasi.</p>
           <div class="hero__actions">
-            <a href="#events" class="btn btn--primary" data-i18n="heroBtnEvents">Tadbirlarda ishtirok etish</a>
-            <a href="#ministries" class="btn btn--outline" data-i18n="heroBtnExplore">Vazirliklar bilan tanishish</a>
+            <a href="#register" class="btn btn--primary" data-i18n="heroBtnEvents">Talant Show'ga yozilish</a>
+            <a href="#programs" class="btn btn--outline" data-i18n="heroBtnExplore">Yo'nalishlarni ko'rish</a>
           </div>
-          <div class="hero__stats">
-            <div class="stat-card">
-              <span class="stat-card__num" data-i18n="stat1Num">5</span>
-              <span class="stat-card__label" data-i18n="stat1Label">Asosiy Vazirlik</span>
+          <div class="hero__highlights">
+            <div class="highlight-item">
+              <span class="highlight-item__val" data-i18n="hl1Val">JIDU / UWED</span>
+              <span class="highlight-item__label" data-i18n="hl1Label">Rasmiy Talabalar Klubi</span>
             </div>
-            <div class="stat-card">
-              <span class="stat-card__num" data-i18n="stat2Num">9</span>
-              <span class="stat-card__label" data-i18n="stat2Label">Faoliyat Yo'nalishi</span>
+            <div class="highlight-item">
+              <span class="highlight-item__val" data-i18n="hl2Val">9 Yo'nalish</span>
+              <span class="highlight-item__label" data-i18n="hl2Label">Diplomatiya, IT, Madaniyat va Sport</span>
             </div>
-            <div class="stat-card">
-              <span class="stat-card__num" data-i18n="stat3Num">4</span>
-              <span class="stat-card__label" data-i18n="stat3Label">Asosiy Tamoyil</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-card__num" data-i18n="stat4Num">100%</span>
-              <span class="stat-card__label" data-i18n="stat4Label">Ochiq Boshqaruv</span>
+            <div class="highlight-item">
+              <span class="highlight-item__val" data-i18n="hl3Val">Talant Show</span>
+              <span class="highlight-item__label" data-i18n="hl3Label">Yaqinlashayotgan Katta Tadbir</span>
             </div>
           </div>
         </div>
@@ -87,18 +85,19 @@
             <img class="emblem-card__img" src="assets/logos/diplomatic-liberty.jpg" alt="Diplomatic Liberty Gerbi" onerror="window.__dlFallbackLogo(this)">
           </div>
           <h2 class="emblem-card__title" data-i18n="emblemTitle">«Diplomatic Liberty»</h2>
+          <p class="emblem-card__caption" data-i18n="emblemCaption">UWED Student Club</p>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section">
+    <section id="events" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="aboutEyebrow">Missiya va Qadriyatlar</span>
-          <h2 class="section-title" data-i18n="aboutTitle">Klubning Missiyasi va 4 Asosiy Tamoyili</h2>
-          <p class="section-desc" data-i18n="aboutDesc">Biz talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan keng hamkorlik tarmog'ini yaratish uchun birlashganmiz.</p>
+          <span class="section-eyebrow" data-i18n="eventsEyebrow">Upcoming Events</span>
+          <h2 class="section-title" data-i18n="eventsTitle">Yaqinlashib Kelayotgan Tadbir</h2>
+          <p class="section-desc" data-i18n="eventsDesc">Klubimiz tomonidan tashkil etilayotgan eng yaqin tadbir bilan tanishing va ishtirokchi sifatida ro'yxatdan o'ting.</p>
         </div>
-        <div class="grid-4" id="principlesGrid"></div>
+        <div id="eventsSpotlightWrap"></div>
       </div>
     </section>
 
@@ -120,35 +119,14 @@
       </div>
     </section>
 
-    <section id="ministries" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow" data-i18n="minEyebrow">Ijroiya Tuzilma · 5 Vazirlik</span>
-          <h2 class="section-title" data-i18n="minTitle">Vazirlar Kengashi va 5 Asosiy Vazirlik</h2>
-          <p class="section-desc" data-i18n="minDesc">Har bir vazirlik o'z yo'nalishi bo'yicha yillik reja tuzadi, loyihalarni muvofiqlashtiradi va Kengash oldida hisobdor bo'ladi.</p>
-        </div>
-        <div class="grid-3" id="ministriesGrid"></div>
-      </div>
-    </section>
-
-    <section id="events" class="section section--alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow" data-i18n="eventsEyebrow">Upcoming Events</span>
-          <h2 class="section-title" data-i18n="eventsTitle">Yaqinlashib Kelayotgan Tadbirlar</h2>
-          <p class="section-desc" data-i18n="eventsDesc">Klubimiz tomonidan tashkil etilayotgan ochiq forumlar, debatlar va intellektual uchrashuvlarda ishtirok eting.</p>
-        </div>
-        <div class="grid-3" id="eventsGrid"></div>
-      </div>
-    </section>
-
     <section id="team" class="section">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow" data-i18n="teamEyebrow">Boshqaruv va Jamoa</span>
           <h2 class="section-title" data-i18n="teamTitle">Jamoamiz</h2>
-          <p class="section-desc" data-i18n="teamDesc">Klub faoliyatini Prezident va beshta yo'nalish bo'yicha mas'ul vazirlar jamoasi boshqaradi.</p>
+          <p class="section-desc" data-i18n="teamDesc">Klub faoliyatini Prezident va yo'nalishlar bo'yicha mas'ul rahbarlar jamoasi boshqaradi.</p>
         </div>
+        <div class="team-lead-wrap" id="teamLeadWrap"></div>
         <div class="grid-3" id="teamGrid"></div>
       </div>
     </section>
@@ -164,18 +142,35 @@
       </div>
     </section>
 
-    <section id="register" class="section">
+    <section id="register" class="section section--ivory">
       <div class="container">
-        <div class="register-wrap">
-          <div class="section-header">
-            <span class="section-eyebrow" data-i18n="regEyebrow">Onlayn Ro'yxatdan O'tish</span>
-            <h2 class="section-title" data-i18n="regTitle">Tadbirga Ishtirokchi Sifatida Yozilish</h2>
-            <p class="section-desc" data-i18n="regDesc">O'zingiz qiziqqan tadbirni tanlang va ishtirokchi sifatida ro'yxatdan o'ting.</p>
-          </div>
+        <div class="register-grid">
+          <aside class="register-aside">
+            <div>
+              <span class="register-aside__eyebrow" data-i18n="regEyebrow">Onlayn Ro'yxatdan O'tish</span>
+              <h2 class="register-aside__title" data-i18n="regTitle">Tadbirga Ishtirokchi Sifatida Yozilish</h2>
+              <p class="register-aside__desc" data-i18n="regDesc">Ma'lumotlaringizni qoldiring — arizangiz darhol qabul qilinadi va tadbir vaqti aniqlangach sizga xabar beriladi.</p>
+            </div>
+
+            <ul class="register-steps">
+              <li>
+                <span class="register-steps__num">1</span>
+                <span data-i18n="step1">Tadbirni tanlang va shaxsiy ma'lumotlaringizni kiriting</span>
+              </li>
+              <li>
+                <span class="register-steps__num">2</span>
+                <span data-i18n="step2">Arizangiz avtomatik ravishda tashkilotchilar bazasiga tushadi</span>
+              </li>
+              <li>
+                <span class="register-steps__num">3</span>
+                <span data-i18n="step3">Aniq sana va vaqt tasdiqlangach Telegram orqali xabar olasiz</span>
+              </li>
+            </ul>
+          </aside>
 
           <form class="form-card" id="eventRegForm">
             <div class="form-group">
-              <label class="form-label" for="regEventSelect" data-i18n="lblEventSelect">Qaysi tadbirda ishtirok etmoqchisiz? *</label>
+              <label class="form-label" for="regEventSelect" data-i18n="lblEventSelect">Tadbirni tanlang *</label>
               <select class="form-control" id="regEventSelect" required></select>
             </div>
 
@@ -232,17 +227,26 @@
           <img class="brand__logo" src="assets/logos/diplomatic-liberty.jpg" alt="Diplomatic Liberty" onerror="window.__dlFallbackLogo(this)">
           <span class="brand__text">
             <span class="brand__title" style="color:#FFFFFF;">Diplomatic Liberty</span>
-            <span class="brand__sub" style="color:#C5A059;">Jahon iqtisodiyoti va diplomatiya universiteti</span>
+            <span class="brand__sub" style="color:#DFC286;">Jahon iqtisodiyoti va diplomatiya universiteti</span>
           </span>
         </div>
-        <a href="#events" class="btn btn--primary btn--sm" data-i18n="footerBtnEvents">Tadbirlar</a>
+
+        <div class="footer__links">
+          <a href="#home" data-i18n="navHome">Bosh sahifa</a>
+          <a href="#events" data-i18n="navEvents">Tadbirlar</a>
+          <a href="#programs" data-i18n="navPrograms">Yo'nalishlar</a>
+          <a href="#team" data-i18n="navTeam">Jamoamiz</a>
+          <a href="#partners" data-i18n="navPartners">Hamkorlar</a>
+        </div>
+
+        <a href="#register" class="btn btn--gold btn--sm" data-i18n="footerBtnEvents">Talant Show'ga yozilish</a>
       </div>
-      <p class="footer__copy">© «Diplomatic Liberty» talabalar klubi. Barcha huquqlar himoyalangan.</p>
+      <p class="footer__copy">© «Diplomatic Liberty» talabalar klubi (JIDU / UWED). Barcha huquqlar himoyalangan.</p>
     </div>
   </footer>
 
-  <script src="js/data.js?v=10"></script>
-  <script src="js/main.js?v=10"></script>
-  <script src="js/animations.js?v=10"></script>
+  <script src="js/data.js?v=11"></script>
+  <script src="js/main.js?v=11"></script>
+  <script src="js/animations.js?v=11"></script>
 </body>
 </html>

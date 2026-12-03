@@ -39,7 +39,7 @@
         });
       }, { threshold: 0.05 });
 
-      const revealSelector = ".section-header, .principle-card, .program-card, .ministry-card, .event-card, .team-card, .partner-card, .form-card";
+      const revealSelector = ".section-header, .event-spotlight, .program-card, .team-lead-card, .team-card, .partner-card, .register-aside, .form-card";
       const hasFinePointer = window.matchMedia("(pointer: fine)").matches;
 
       const bindCards = () => {
@@ -54,7 +54,7 @@
           }
         });
 
-        document.querySelectorAll(".principle-card, .program-card, .ministry-card, .event-card, .team-card, .partner-card, .emblem-card").forEach((card) => {
+        document.querySelectorAll(".program-card, .team-lead-card, .team-card, .partner-card, .emblem-card").forEach((card) => {
           if (card.dataset.dlTilt) return;
           card.dataset.dlTilt = "1";
           card.classList.add("dl-card-fx");
@@ -66,8 +66,8 @@
             const y = e.clientY - rect.top;
             card.style.setProperty("--mx", ((x / rect.width) * 100).toFixed(1) + "%");
             card.style.setProperty("--my", ((y / rect.height) * 100).toFixed(1) + "%");
-            card.style.setProperty("--dl-ry", (((x / rect.width) - 0.5) * 5).toFixed(2) + "deg");
-            card.style.setProperty("--dl-rx", ((0.5 - (y / rect.height)) * 5).toFixed(2) + "deg");
+            card.style.setProperty("--dl-ry", (((x / rect.width) - 0.5) * 4).toFixed(2) + "deg");
+            card.style.setProperty("--dl-rx", ((0.5 - (y / rect.height)) * 4).toFixed(2) + "deg");
           });
 
           card.addEventListener("mouseleave", () => {

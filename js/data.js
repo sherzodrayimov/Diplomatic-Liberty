@@ -5,30 +5,29 @@ window.DL_DATA = {
   i18n: {
     uz: {
       univRibbon: "Jahon iqtisodiyoti va diplomatiya universiteti (JIDU / UWED) qoshidagi talabalar klubi",
+      topBarTag: "UWED · Tashkent",
       navHome: "Bosh sahifa",
-      navAbout: "Missiya",
-      navPrograms: "Yo'nalishlar",
-      navMinistries: "5 Vazirlik",
       navEvents: "Tadbirlar",
+      navPrograms: "Yo'nalishlar",
       navTeam: "Jamoamiz",
       navPartners: "Hamkorlar",
-      heroPill: "Rasmiy Talabalar Klubi",
-      heroTitle: "Diplomatiya, <span>Bir Oila</span> va Talabalar Tashabbusi",
+      heroPill: "Yaqinlashayotgan tadbir: Talant Show · JIDU, A-faollar zali",
+      heroTitle: "Diplomatiya, <span>Hamjihatlik</span> va Talabalar Tashabbusi",
       heroSubtitle: "Talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan hamkorlik tarmog'ini yaratish platformasi.",
-      heroBtnEvents: "Tadbirlarda ishtirok etish",
-      heroBtnExplore: "Vazirliklar bilan tanishish",
-      stat1Num: "5",
-      stat1Label: "Asosiy Vazirlik",
-      stat2Num: "9",
-      stat2Label: "Faoliyat Yo'nalishi",
-      stat3Num: "4",
-      stat3Label: "Asosiy Tamoyil",
-      stat4Num: "100%",
-      stat4Label: "Ochiq Boshqaruv",
+      heroBtnEvents: "Talant Show'ga yozilish",
+      heroBtnExplore: "Yo'nalishlarni ko'rish",
+      hl1Val: "JIDU / UWED",
+      hl1Label: "Rasmiy Talabalar Klubi",
+      hl2Val: "9 Yo'nalish",
+      hl2Label: "Diplomatiya, IT, Madaniyat va Sport",
+      hl3Val: "Talant Show",
+      hl3Label: "Yaqinlashayotgan Katta Tadbir",
       emblemTitle: "«Diplomatic Liberty»",
-      aboutEyebrow: "Missiya va Qadriyatlar",
-      aboutTitle: "Klubning Missiyasi va 4 Asosiy Tamoyili",
-      aboutDesc: "Biz talabalarning darsdan tashqari vaqtini mazmunli tashkil etish, Universitetning mavjud imkoniyatlarini ishga tushirish va o'zaro hurmatga asoslangan keng hamkorlik tarmog'ini yaratish uchun birlashganmiz.",
+      emblemCaption: "UWED Student Club",
+      eventsEyebrow: "Upcoming Events",
+      eventsTitle: "Yaqinlashib Kelayotgan Tadbir",
+      eventsDesc: "Klubimiz tomonidan tashkil etilayotgan eng yaqin tadbir bilan tanishing va ishtirokchi sifatida ro'yxatdan o'ting.",
+      eventParticipateBtn: "Ishtirok etish →",
       progEyebrow: "Faoliyat Yo'nalishlari",
       progTitle: "Klubning Asosiy Faoliyat Yo'nalishlari",
       progDesc: "Diplomatik amaliyotdan tortib kampus tashabbuslari va sport turnirlarigacha bo'lgan barcha yo'nalishlarni ko'rib chiqing.",
@@ -37,23 +36,19 @@ window.DL_DATA = {
       filterSkills: "Tillar va IT",
       filterCampus: "Kampus Tashabbuslari",
       filterCulture: "Kitobxonlik va Sport",
-      minEyebrow: "Ijroiya Tuzilma · 5 Vazirlik",
-      minTitle: "Vazirlar Kengashi va 5 Asosiy Vazirlik",
-      minDesc: "Har bir vazirlik o'z yo'nalishi bo'yicha yillik reja tuzadi, loyihalarni muvofiqlashtiradi va Kengash oldida hisobdor bo'ladi.",
-      eventsEyebrow: "Upcoming Events",
-      eventsTitle: "Yaqinlashib Kelayotgan Tadbirlar",
-      eventsDesc: "Klubimiz tomonidan tashkil etilayotgan eng yaqin tadbir bilan tanishing va ishtirokchi sifatida ro'yxatdan o'ting.",
-      eventParticipateBtn: "Ishtirok etish →",
       teamEyebrow: "Boshqaruv va Jamoa",
       teamTitle: "Jamoamiz",
-      teamDesc: "Klub faoliyatini Prezident va beshta yo'nalish bo'yicha mas'ul vazirlar jamoasi boshqaradi.",
+      teamDesc: "Klub faoliyatini Prezident va yo'nalishlar bo'yicha mas'ul rahbarlar jamoasi boshqaradi.",
       partEyebrow: "Hamkorlarimiz",
       partTitle: "Talabalar Tashkilotlari bilan Hamkorlik",
       partDesc: "Hamkorlik tenglik, o'zaro hurmat va manfaat asosida quriladi; Klub hamkor tashkilotlar mustaqilligini hurmat qiladi.",
       regEyebrow: "Onlayn Ro'yxatdan O'tish",
       regTitle: "Tadbirga Ishtirokchi Sifatida Yozilish",
-      regDesc: "Tadbirni tanlang va ishtirokchi sifatida ro'yxatdan o'ting.",
-      lblEventSelect: "Qaysi tadbirda ishtirok etmoqchisiz? *",
+      regDesc: "Ma'lumotlaringizni qoldiring — arizangiz darhol qabul qilinadi va tadbir vaqti aniqlangach sizga xabar beriladi.",
+      step1: "Tadbirni tanlang va shaxsiy ma'lumotlaringizni kiriting",
+      step2: "Arizangiz avtomatik ravishda tashkilotchilar bazasiga tushadi",
+      step3: "Aniq sana va vaqt tasdiqlangach Telegram orqali xabar olasiz",
+      lblEventSelect: "Tadbirni tanlang *",
       lblName: "To'liq ism-familiyangiz (F.I.Sh.) *",
       lblFaculty: "Fakultet / OTM *",
       lblCourse: "Bosqich (Kurs) *",
@@ -61,34 +56,33 @@ window.DL_DATA = {
       lblNote: "Qo'shimcha savol yoki taklifingiz (ixtiyoriy)",
       btnSubmit: "Ishtirok etish uchun ro'yxatdan o'tish",
       successMsg: "✓ Ro'yxatdan o'tishingiz muvaffaqiyatli qabul qilindi! Tadbir tafsilotlari tez orada sizga yuboriladi.",
-      footerBtnEvents: "Tadbirlar"
+      footerBtnEvents: "Talant Show'ga yozilish"
     },
     en: {
       univRibbon: "Student Club under the University of World Economy and Diplomacy (UWED)",
+      topBarTag: "UWED · Tashkent",
       navHome: "Home",
-      navAbout: "Mission",
-      navPrograms: "Programs",
-      navMinistries: "5 Ministries",
       navEvents: "Upcoming Events",
+      navPrograms: "Programs",
       navTeam: "Our Team",
       navPartners: "Partners",
-      heroPill: "Official Student Club",
-      heroTitle: "Diplomacy, <span>One Family</span> & Student Initiative",
-      heroSubtitle: "A self-governing student platform dedicated to meaningful extracurricular life, unlocking university opportunities, and building respectful inter-university cooperation.",
-      heroBtnEvents: "Participate in Events",
-      heroBtnExplore: "Explore 5 Ministries",
-      stat1Num: "5",
-      stat1Label: "Core Ministries",
-      stat2Num: "9",
-      stat2Label: "Focus Areas",
-      stat3Num: "4",
-      stat3Label: "Core Principles",
-      stat4Num: "100%",
-      stat4Label: "Open Governance",
+      heroPill: "Upcoming Event: Talant Show · UWED, Assembly Hall A",
+      heroTitle: "Diplomacy, <span>Unity</span> & Student Initiative",
+      heroSubtitle: "A student-led platform dedicated to meaningful extracurricular life, unlocking university opportunities, and building respectful inter-university cooperation.",
+      heroBtnEvents: "Register for Talant Show",
+      heroBtnExplore: "Explore Programs",
+      hl1Val: "JIDU / UWED",
+      hl1Label: "Official Student Club",
+      hl2Val: "9 Areas",
+      hl2Label: "Diplomacy, IT, Culture & Sports",
+      hl3Val: "Talant Show",
+      hl3Label: "Upcoming Flagship Event",
       emblemTitle: "«Diplomatic Liberty»",
-      aboutEyebrow: "Mission & Values",
-      aboutTitle: "Club Mission & 4 Core Principles",
-      aboutDesc: "We unite to organize meaningful student life, activate underutilized university opportunities, and build a cooperative network grounded in mutual respect.",
+      emblemCaption: "UWED Student Club",
+      eventsEyebrow: "Upcoming Events",
+      eventsTitle: "Upcoming Club Event",
+      eventsDesc: "Discover our upcoming flagship event and register to participate.",
+      eventParticipateBtn: "Participate →",
       progEyebrow: "Focus Areas",
       progTitle: "Core Areas of Activity",
       progDesc: "Explore our programs ranging from diplomatic protocol and debates to campus initiatives and sports tournaments.",
@@ -97,23 +91,19 @@ window.DL_DATA = {
       filterSkills: "Languages & IT",
       filterCampus: "Campus Initiatives",
       filterCulture: "Reading & Sports",
-      minEyebrow: "Executive Structure · 5 Ministries",
-      minTitle: "Council of Ministers & 5 Core Ministries",
-      minDesc: "Each ministry develops an annual action plan, coordinates projects, and reports transparently to the Council.",
-      eventsEyebrow: "Upcoming Events",
-      eventsTitle: "Upcoming Club Events",
-      eventsDesc: "Discover our upcoming flagship event and register to participate.",
-      eventParticipateBtn: "Participate →",
       teamEyebrow: "Governance & Team",
       teamTitle: "Our Team",
-      teamDesc: "The Club is led by the President and a dedicated team of five ministers overseeing core directions.",
+      teamDesc: "The Club is led by the President and a dedicated team of coordinators overseeing key directions.",
       partEyebrow: "Our Partners",
       partTitle: "Cooperation with Student Organizations",
       partDesc: "Partnerships are built on equality, mutual respect, and shared benefit while respecting each organization's autonomy.",
       regEyebrow: "Online Registration",
       regTitle: "Register as an Event Participant",
-      regDesc: "Select the event and submit your details to reserve your spot.",
-      lblEventSelect: "Which event would you like to attend? *",
+      regDesc: "Submit your details below — your registration is recorded instantly and we will notify you once the exact schedule is announced.",
+      step1: "Select the event and fill in your personal details",
+      step2: "Your registration is sent directly to the organizing team",
+      step3: "Receive event updates via Telegram once the schedule is set",
+      lblEventSelect: "Select Event *",
       lblName: "Full Name *",
       lblFaculty: "Faculty / University *",
       lblCourse: "Year of Study *",
@@ -121,45 +111,12 @@ window.DL_DATA = {
       lblNote: "Questions or comments (optional)",
       btnSubmit: "Register to Participate",
       successMsg: "✓ Your registration has been received! Event details will be sent to you shortly.",
-      footerBtnEvents: "Upcoming Events"
+      footerBtnEvents: "Register for Talant Show"
     }
   },
-  principles: [
-    {
-      num: "01",
-      title: { uz: "Bir oila", en: "One Family" },
-      text: {
-        uz: "A'zolar o'rtasida fakultet, kurs, guruh yoki boshqa belgi bo'yicha ajratish va o'zaro raqobat bo'lmaydi; barcha a'zolar teng huquqli.",
-        en: "No division or unhealthy rivalry among members by faculty, year, or group; all members enjoy equal rights."
-      }
-    },
-    {
-      num: "02",
-      title: { uz: "Ochiqlik", en: "Transparency" },
-      text: {
-        uz: "Kengash qarorlari, loyiha natijalari va hisobotlar a'zolarga ochiq e'lon qilinadi (shaxsiy ma'lumotlar qat'iy himoyalangan holda).",
-        en: "Council decisions, project outcomes, and reports are openly published to members while strictly protecting personal data."
-      }
-    },
-    {
-      num: "03",
-      title: { uz: "Ixtiyoriylik va halollik", en: "Voluntarism & Integrity" },
-      text: {
-        uz: "Klubdagi faoliyat ixtiyoriy va haq to'lanmaydi; hech kim o'z mavqeidan shaxsiy manfaat yo'lida foydalanmaydi.",
-        en: "Participation is voluntary and unpaid; no member uses their position for personal gain."
-      }
-    },
-    {
-      num: "04",
-      title: { uz: "Tenglik va hurmat", en: "Equality & Respect" },
-      text: {
-        uz: "Universitetlararo aloqalarda barcha hamkorlar teng hisoblanadi; Klub o'zaro hurmat va do'stona sheriklik asosida hamkorlik qiladi.",
-        en: "All inter-university partners are treated as equals; the Club cooperates on mutual respect and friendly partnership."
-      }
-    }
-  ],
   programs: [
     {
+      num: "01",
       cat: "diplomacy",
       tag: { uz: "Diplomatiya", en: "Diplomacy" },
       title: { uz: "Munozara va Muzokara Klublari", en: "Debate & Negotiation Labs" },
@@ -169,6 +126,7 @@ window.DL_DATA = {
       }
     },
     {
+      num: "02",
       cat: "diplomacy",
       tag: { uz: "Protokol", en: "Protocol" },
       title: { uz: "Diplomatik Protokol va Etiket", en: "Diplomatic Protocol & Etiquette" },
@@ -178,6 +136,7 @@ window.DL_DATA = {
       }
     },
     {
+      num: "03",
       cat: "diplomacy",
       tag: { uz: "Hamkorlik", en: "Cooperation" },
       title: { uz: "Universitetlararo Forumlar", en: "Inter-University Forums" },
@@ -187,6 +146,7 @@ window.DL_DATA = {
       }
     },
     {
+      num: "04",
       cat: "skills",
       tag: { uz: "Tillar", en: "Languages" },
       title: { uz: "Xorijiy Tillar Amaliyoti", en: "Foreign Language Practice" },
@@ -196,6 +156,7 @@ window.DL_DATA = {
       }
     },
     {
+      num: "05",
       cat: "skills",
       tag: { uz: "Texnologiya", en: "Technology" },
       title: { uz: "Axborot Texnologiyalari (IT)", en: "Information Technology (IT)" },
@@ -205,6 +166,7 @@ window.DL_DATA = {
       }
     },
     {
+      num: "06",
       cat: "campus",
       tag: { uz: "Kampus", en: "Campus" },
       title: { uz: "Yashirin Imkoniyatlarni Ishga Tushirish", en: "Activating Campus Opportunities" },
@@ -214,6 +176,7 @@ window.DL_DATA = {
       }
     },
     {
+      num: "07",
       cat: "campus",
       tag: { uz: "Tashabbus", en: "Initiative" },
       title: { uz: "Talabalar Ovozi va Tashabbuslar", en: "Student Voice & Initiatives" },
@@ -223,6 +186,7 @@ window.DL_DATA = {
       }
     },
     {
+      num: "08",
       cat: "culture",
       tag: { uz: "Kitobxonlik", en: "Reading" },
       title: { uz: "Kitobxonlik va Intellektual Kechalar", en: "Book Club & Intellectual Evenings" },
@@ -232,94 +196,13 @@ window.DL_DATA = {
       }
     },
     {
+      num: "09",
       cat: "culture",
       tag: { uz: "Sport", en: "Sports" },
       title: { uz: "Sport Turnirlari va Sog'lom Hayot", en: "Sports Tournaments & Wellness" },
       text: {
         uz: "Fakultetlararo va universitetlararo futbol, shaxmat, stol tennisi hamda sog'lomlashtirish musobaqalari.",
         en: "Inter-faculty and inter-university football, chess, table tennis, and wellness tournaments."
-      }
-    }
-  ],
-  ministries: [
-    {
-      tag: { uz: "01 · Vazirlik", en: "01 · Ministry" },
-      title: { uz: "Sport va tadbirlar vazirligi", en: "Ministry of Sports & Events" },
-      tasks: {
-        uz: [
-          "Sport musobaqalari va sog'lomlashtirish tadbirlarini tashkil etish",
-          "Klubning ochilish marosimi, uchrashuvlar va turnirlarini rejalashtirish",
-          "Tadbirlarda tartib-intizom va xavfsizlikni ta'minlash"
-        ],
-        en: [
-          "Organizing sports tournaments and wellness activities",
-          "Planning opening ceremonies, meetings, and club events",
-          "Ensuring order and safety during all events"
-        ]
-      }
-    },
-    {
-      tag: { uz: "02 · Vazirlik", en: "02 · Ministry" },
-      title: { uz: "Madaniyat va yoshlar ishlari vazirligi", en: "Ministry of Culture & Youth Affairs" },
-      tasks: {
-        uz: [
-          "Madaniy, intellektual va kitobxonlik tadbirlarini o'tkazish",
-          "Talabalar murojaat va kampus takliflari reestrini yuritish",
-          "Yoshlar tashabbuslari va iqtidorli talabalarni qo'llab-quvvatlash"
-        ],
-        en: [
-          "Hosting cultural, intellectual, and book club events",
-          "Maintaining the registry of student proposals and campus ideas",
-          "Supporting youth initiatives and talented students"
-        ]
-      }
-    },
-    {
-      tag: { uz: "03 · Vazirlik", en: "03 · Ministry" },
-      title: { uz: "Media va raqamli ishlar vazirligi", en: "Ministry of Media & Digital Affairs" },
-      tasks: {
-        uz: [
-          "Rasmiy kanallar (veb-sayt, Telegram, ijtimoiy tarmoqlar) boshqaruvi",
-          "Brend, logotipdan to'g'ri foydalanish va foto/video yoritish",
-          "A'zolar ro'yxati va raqamli arxiv xavfsizligi"
-        ],
-        en: [
-          "Managing official channels (website, Telegram, social media)",
-          "Brand and logo stewardship plus photo/video coverage",
-          "Maintaining member registry and digital archive security"
-        ]
-      }
-    },
-    {
-      tag: { uz: "04 · Vazirlik", en: "04 · Ministry" },
-      title: { uz: "Tashqi ishlar vazirligi", en: "Ministry of Foreign Affairs" },
-      tasks: {
-        uz: [
-          "Universitetlararo aloqalar va hamkorlik memorandumlari loyihalari",
-          "Rasmiy delegatsiyalarni kutib olish va diplomatik protokol",
-          "Boshqa OTMlardagi hamkor tashkilotlar bilan qo'shma loyihalar"
-        ],
-        en: [
-          "Inter-university relations and cooperation memoranda",
-          "Hosting delegations and managing diplomatic protocol",
-          "Joint projects with partner student organizations"
-        ]
-      }
-    },
-    {
-      tag: { uz: "05 · Vazirlik", en: "05 · Ministry" },
-      title: { uz: "Moliya va rivojlanish vazirligi", en: "Ministry of Finance & Development" },
-      tasks: {
-        uz: [
-          "Byudjet, kirim-chiqim reestri va ochiq moliyaviy hisobotlar",
-          "Grantlar va homiylik loyihalarini jalb qilish",
-          "Klubning uzoq muddatli rivojlanish strategiyasini ishlab chiqish"
-        ],
-        en: [
-          "Budgeting, income-expense registry, and transparent reporting",
-          "Attracting grants and ethical sponsorships",
-          "Developing the Club's long-term growth strategy"
-        ]
       }
     }
   ],
@@ -332,73 +215,82 @@ window.DL_DATA = {
         uz: "Talant Show",
         en: "Talant Show"
       },
+      posterSub: {
+        uz: "«DIPLOMATIC LIBERTY» MAXSUS LOYIHASI",
+        en: "«DIPLOMATIC LIBERTY» SPECIAL SHOWCASE"
+      },
       description: {
-        uz: "Talabalarning ijodiy qobiliyatlari, sahna mahorati va noyob iste'dodlarini namoyish etuvchi katta shou-kecha. Ishtirokchi yoki tomoshabin sifatida ro'yxatdan o'ting!",
+        uz: "Talabalarning ijodiy qobiliyatlari, sahna mahorati va noyob iste'dodlarini namoyish etuvchi katta shou-kecha. Ishtirokchi yoki tomoshabin sifatida hoziroq ro'yxatdan o'ting!",
         en: "A grand showcase celebrating students' creative talents, stage performance, and unique skills. Register now to participate!"
       },
-      location: { uz: "JIDU, A-faollar zali", en: "UWED, Assembly Hall A" },
-      organizer: { uz: "Madaniyat va yoshlar ishlari vazirligi", en: "Ministry of Culture & Youth Affairs" }
+      location: { uz: "JIDU, A-faollar zali", en: "UWED, Assembly Hall A" }
     }
   ],
   team: [
     {
       lead: true,
-      photo: "assets/team/demo-profile.svg",
+      initials: "TS",
+      photo: "assets/team/president.jpg",
       role: { uz: "Klub Prezidenti", en: "Club President" },
-      name: { uz: "Salohiddin Tursunov", en: "Salohiddin Tursunov" },
+      name: { uz: "Tursunov Salohiddin", en: "Salohiddin Tursunov" },
       bio: {
-        uz: "Vazirlar Kengashi raisi, umumiy strategiya va Universitet ma'muriyati bilan hamkorlik.",
-        en: "Chair of the Council of Ministers, overall strategy and university liaison."
+        uz: "Klubning umumiy strategiyasi, jamoa boshqaruvi va Universitet ma'muriyati bilan hamkorlik.",
+        en: "Overall club strategy, team leadership, and university liaison."
       }
     },
     {
       lead: false,
-      photo: "assets/team/demo-profile.svg",
-      role: { uz: "Sport va tadbirlar vaziri", en: "Minister of Sports & Events" },
-      name: { uz: "Jamsher Kattaqulov", en: "Jamsher Kattaqulov" },
+      initials: "KJ",
+      photo: "assets/team/sports.jpg",
+      role: { uz: "Sport va tadbirlar", en: "Sports & Events" },
+      name: { uz: "Kattaqulov Jamsher", en: "Jamsher Kattaqulov" },
       bio: {
-        uz: "Turnirlar, madaniy-sport tadbirlari va tadbirlar xavfsizligi mas'uli.",
+        uz: "Turnirlar, madaniy-sport tadbirlari va tadbirlar tashkiloti mas'uli.",
         en: "Leads sports tournaments, major club events, and venue coordination."
       }
     },
     {
       lead: false,
-      photo: "assets/team/demo-profile.svg",
-      role: { uz: "Madaniyat va yoshlar ishlari vaziri", en: "Minister of Culture & Youth Affairs" },
-      name: { uz: "Samira Gaziyeva ", en: "Samira Gaziyeva" },
+      initials: "SG",
+      photo: "assets/team/culture.jpg",
+      role: { uz: "Madaniyat va yoshlar ishlari", en: "Culture & Youth Affairs" },
+      name: { uz: "Samira Gaziyeva", en: "Samira Gaziyeva" },
       bio: {
-        uz: "Kitobxonlik, intellektual loyihalar va talabalar tashabbuslari reestri mas'uli.",
-        en: "Leads reading clubs, intellectual evenings, and the campus proposals registry."
+        uz: "Madaniy kechalar, kitobxonlik va talabalar ijodiy tashabbuslari mas'uli.",
+        en: "Leads cultural evenings, reading clubs, and student creative initiatives."
       }
     },
     {
       lead: false,
-      photo: "assets/team/demo-profile.svg",
-      role: { uz: "Media va raqamli ishlar vaziri", en: "Minister of Media & Digital Affairs" },
-      name: { uz: "Isroil Ismoilov", en: "Isroil Ismoilov" },
+      initials: "II",
+      photo: "assets/team/media.jpg",
+      role: { uz: "Media va raqamli ishlar", en: "Media & Digital Affairs" },
+      name: { uz: "Ismoilov Isroil", en: "Isroil Ismoilov" },
       bio: {
-        uz: "Rasmiy media kanallar, brending, veb-sayt va raqamli arxiv mas'uli.",
-        en: "Leads official media channels, branding, website, and digital archives."
+        uz: "Rasmiy media kanallar, brending, veb-sayt va raqamli loyihalar mas'uli.",
+        en: "Leads official media channels, branding, website, and digital projects."
       }
     },
     {
       lead: false,
-      photo: "assets/team/demo-profile.svg",
-      role: { uz: "Tashqi ishlar vaziri", en: "Minister of Foreign Affairs" },
-      name: { uz: "Sherzod Rayimov", en: "Sherzod Rayimov" },
+      initials: "RS",
+      photo: "assets/team/foreign.jpg",
+      role: { uz: "Tashqi ishlar", en: "Foreign Affairs" },
+      name: { uz: "Rayimov Sherzod", en: "Sherzod Rayimov" },
       bio: {
-        uz: "Universitetlararo aloqalar, memorandumlar va delegatsiyalar protokoli mas'uli.",
-        en: "Leads inter-university partnerships, memoranda, and delegation protocol."
+        uz: "Universitetlararo aloqalar, hamkorlik va delegatsiyalar protokoli mas'uli.",
+        en: "Leads inter-university partnerships and delegation protocol."
       }
     },
     {
       lead: false,
-      photo: "assets/team/demo-profile.svg",
-      role: { uz: "Moliya va rivojlanish vaziri", en: "Minister of Finance & Development" },
-      name: { uz: "Abdurashid Baxodirov", en: "Abdurashid Baxodirov" },
+      initials: "BA",
+      photo: "assets/team/finance.jpg",
+      role: { uz: "Moliya va rivojlanish", en: "Finance & Development" },
+      name: { uz: "Baxodirov Abdurashid", en: "Abdurashid Baxodirov" },
       bio: {
-        uz: "Ochiq kirim-chiqim reestri, grantlar va rivojlanish rejasi mas'uli.",
-        en: "Leads transparent financial reporting, grants, and long-term growth."
+        uz: "Resurslarni rejalashtirish, homiylik loyihalari va rivojlanish strategiyasi mas'uli.",
+        en: "Leads resource planning, sponsorships, and long-term growth."
       }
     }
   ],
@@ -406,7 +298,7 @@ window.DL_DATA = {
     {
       id: "jidu-yi",
       logo: "assets/logos/jidu-yoshlar-ittifoqi.png",
-      tag: { uz: "Rasmiy hamkor", en: "Official Partner" },
+      tag: { uz: "Rasmiy Hamkor", en: "Official Partner" },
       name: { uz: "JIDU Yoshlar Ittifoqi", en: "UWED Youth Union" },
       description: {
         uz: "Jahon iqtisodiyoti va diplomatiya universiteti talabalarining yirik tashabbuslari, ma'naviy-ma'rifiy va yoshlar loyihalarida yaqin hamkor.",
