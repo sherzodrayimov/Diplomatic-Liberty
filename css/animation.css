@@ -1,0 +1,121 @@
+#dl-scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, #0B1F3A 0%, #6E1D2F 60%, #C5A059 100%);
+  z-index: 99999;
+  pointer-events: none;
+  transition: width 0.08s linear;
+}
+
+body {
+  background-image:
+    radial-gradient(rgba(11, 31, 58, 0.055) 1px, transparent 1px),
+    radial-gradient(circle at 88% 12%, rgba(110, 29, 47, 0.045), transparent 38%),
+    radial-gradient(circle at 12% 78%, rgba(11, 31, 58, 0.045), transparent 42%);
+  background-size: 26px 26px, 100% 100%, 100% 100%;
+  background-attachment: fixed;
+}
+
+.dl-reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.dl-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dl-tilt-card {
+  position: relative;
+  transform-style: preserve-3d;
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+  overflow: hidden;
+}
+
+.dl-tilt-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(197, 160, 89, 0.14),
+    rgba(110, 29, 47, 0.06) 40%,
+    transparent 70%
+  );
+  transition: opacity 0.3s ease;
+}
+
+.dl-tilt-card:hover {
+  border-color: rgba(197, 160, 89, 0.65) !important;
+  box-shadow: 0 16px 36px -12px rgba(11, 31, 58, 0.16);
+}
+
+.dl-tilt-card:hover::after {
+  opacity: 1;
+}
+
+header nav a:not(.btn):not([class*="logo"]):not([class*="brand"]) {
+  position: relative;
+}
+
+header nav a:not(.btn):not([class*="logo"]):not([class*="brand"])::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, #6E1D2F, #C5A059);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+header nav a:not(.btn):not([class*="logo"]):not([class*="brand"]):hover::after,
+header nav a:not(.btn):not([class*="logo"]):not([class*="brand"]).active::after {
+  transform: scaleX(1);
+}
+
+.btn,
+button[type="submit"] {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.btn::before,
+button[type="submit"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transform: skewX(-22deg);
+  transition: left 0.55s ease;
+  pointer-events: none;
+}
+
+.btn:hover::before,
+button[type="submit"]:hover::before {
+  left: 140%;
+}
+
+.btn:active,
+button[type="submit"]:active {
+  transform: scale(0.98);
+}
