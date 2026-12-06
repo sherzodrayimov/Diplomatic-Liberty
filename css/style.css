@@ -772,6 +772,55 @@ button, input, select, textarea {
   color: rgba(255, 255, 255, 0.65);
 }
 
+/* Social Links (Top Bar & Footer) */
+.top-bar__socials {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.top-bar__social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.86);
+  transition: color 0.2s ease;
+}
+
+.top-bar__social-link:hover {
+  color: var(--gold-light);
+}
+
+.footer__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(197, 160, 89, 0.35);
+  transition: all 0.24s var(--ease);
+}
+
+.social-pill:hover {
+  background: rgba(197, 160, 89, 0.18);
+  border-color: var(--gold);
+  color: var(--gold-light);
+  transform: translateY(-2px);
+}
+
 /* Responsive */
 @media (max-width: 992px) {
   .hero__grid {
